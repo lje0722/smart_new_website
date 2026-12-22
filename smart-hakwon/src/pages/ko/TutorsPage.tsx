@@ -29,9 +29,7 @@ export default function TutorsPage() {
               <li>KAIST 금융 MBA</li>
               <li>금융업계 경력 4년</li>
               <li>강의 경력 15년 이상</li>
-            </ul>
-            <p style={{ margin: "8px 0 0", color: "var(--body)" }}>[원장님 인사말 2–3문장 — 선택 사항]</p>
-          </div>
+            </ul>          </div>
         </div>
       </section>
       <section className="section" style={{ paddingTop: "56px" }}>
