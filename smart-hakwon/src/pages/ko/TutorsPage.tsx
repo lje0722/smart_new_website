@@ -1,5 +1,10 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
+import sunnyPhoto from '../../assets/tutors/sunny.avif';
+import alexPhoto from '../../assets/tutors/alex.avif';
+import shreshtPhoto from '../../assets/tutors/shresht.avif';
+import serenaPhoto from '../../assets/tutors/serena.avif';
+import nidhiPhoto from '../../assets/tutors/nidhi.avif';
 
 /**
  * 강사진 — Smart Hakwon
@@ -15,7 +20,7 @@ export default function TutorsPage() {
       </section>
       <section className="section" style={{ paddingBottom: 0 }}>
         <div className="wrap split" style={{ alignItems: "center", paddingBottom: "56px", borderBottom: "1px solid var(--line)" }}>
-          <div className="photo" style={{ aspectRatio: "4/5", maxWidth: "360px", flex: "0 1 360px", margin: "0 auto" }}>[원장님 사진 — DSC01398.jpg]</div>
+          <img className="tutor-photo director-photo" src={sunnyPhoto} alt="Lee Sungyoon (Sunny)" width={744} height={928} />
           <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
             <span className="eyebrow">원장</span>
             <h2 className="serif" style={{ fontSize: "32px" }}>Lee Sungyoon{' '}<span style={{ color: "var(--muted)", fontSize: "22px" }}>(Sunny)</span></h2>
@@ -31,9 +36,9 @@ export default function TutorsPage() {
       </section>
       <section className="section" style={{ paddingTop: "56px" }}>
         <div className="wrap">
-          <div className="grid g3">
+          <div className="grid g4">
             <div className="tutor">
-              <div className="photo">[사진 — Alex Koo Profile photo]</div>
+              <img className="tutor-photo" src={alexPhoto} alt="Alex Koo" width={744} height={928} loading="lazy" />
               <div className="body">
                 <span className="name">Alex Koo</span>
                 <span className="role">수학</span>
@@ -45,20 +50,7 @@ export default function TutorsPage() {
               </div>
             </div>
             <div className="tutor">
-              <div className="photo">[사진 — Shresht Grover Profile Photo]</div>
-              <div className="body">
-                <span className="name">Shresht Grover</span>
-                <span className="role">수학</span>
-                <ul>
-                  <li>University of Oxford 수학 학사·석사</li>
-                  <li>IGCSE Additional Mathematics 전 세계 최고점 Cambridge Award 수상</li>
-                  <li>IB, A-Level, Oxford MAT 지도 경력</li>
-                  <li>개념의 빈틈을 정확히 찾아 수준에 맞게 명쾌하게 설명</li>
-                </ul>
-              </div>
-            </div>
-            <div className="tutor">
-              <div className="photo">[사진 — Serena]</div>
+              <img className="tutor-photo" src={serenaPhoto} alt="Serena" width={744} height={928} loading="lazy" />
               <div className="body">
                 <span className="name">Serena</span>
                 <span className="role">수학</span>
@@ -71,20 +63,7 @@ export default function TutorsPage() {
               </div>
             </div>
             <div className="tutor">
-              <div className="photo">[사진 — Sun yuan]</div>
-              <div className="body">
-                <span className="name">Low Sun Yuan</span>
-                <span className="role">수학</span>
-                <ul>
-                  <li>싱가포르국립대(NUS) 수학 학사, 데이터 분석 복수전공</li>
-                  <li>School of the Arts, Singapore (SOTA) 졸업</li>
-                  <li>IB·IGCSE 중심 수학·과학 강의 경력 5년 이상</li>
-                  <li>NUS Teach SG 및 싱가포르 교육부(MOE) 수학·과학 인턴십 참여</li>
-                </ul>
-              </div>
-            </div>
-            <div className="tutor">
-              <div className="photo">[사진 — Nidhi]</div>
+              <img className="tutor-photo" src={nidhiPhoto} alt="Nidhi Dileep Kaneri" width={744} height={928} loading="lazy" />
               <div className="body">
                 <span className="name">Nidhi Dileep Kaneri</span>
                 <span className="role">수학</span>
@@ -92,6 +71,19 @@ export default function TutorsPage() {
                   <li>IB·IGCSE·Pearson Edexcel 지도 경력 4년 이상</li>
                   <li>싱가포르경영대(SMU) 재학, SMU 학생회 운영 담당</li>
                   <li>소외계층 학생 수학·영어 지도, 로보틱스 교육 프로그램 등 해외 교육 경험</li>
+                </ul>
+              </div>
+            </div>
+            <div className="tutor">
+              <img className="tutor-photo" src={shreshtPhoto} alt="Shresht Grover" width={744} height={928} loading="lazy" />
+              <div className="body">
+                <span className="name">Shresht Grover</span>
+                <span className="role">수학</span>
+                <ul>
+                  <li>University of Oxford 수학 학사·석사</li>
+                  <li>IGCSE Additional Mathematics 전 세계 최고점 Cambridge Award 수상</li>
+                  <li>IB, A-Level, Oxford MAT 지도 경력</li>
+                  <li>개념의 빈틈을 정확히 찾아 수준에 맞게 명쾌하게 설명</li>
                 </ul>
               </div>
             </div>

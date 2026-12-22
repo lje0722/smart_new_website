@@ -140,6 +140,9 @@ h1,h2,h3{margin:0;color:var(--navy)}
 .tutor{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s ease,box-shadow .15s ease}
 .tutor:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(18,33,59,.08)}
 .tutor .photo{border:none;border-radius:0;aspect-ratio:4/5;font-size:13px;font-weight:500;color:#4E76B8}
+/* tutor photos: always 4:5, cropped to fill (never stretched), faces kept in frame */
+.tutor-photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;background:var(--photo)}
+.director-photo{max-width:360px;flex:0 1 360px;margin:0 auto;border-radius:20px;border:1px solid var(--line2)}
 .tutor .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px}
 .tutor .name{font-weight:700;font-size:17px;color:var(--navy)}
 .tutor .role{font-size:13px;font-weight:700;color:var(--accent)}
