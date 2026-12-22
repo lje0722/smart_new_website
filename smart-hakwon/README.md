@@ -135,5 +135,9 @@ CMS collections (timetables, tutors) → forms → redirects from old URLs.
 ## Hosting this build elsewhere
 
 `npm run build` produces a static `dist/` folder. Because the site uses client-side routing,
-the host must serve `index.html` for unknown paths (an SPA fallback). This is the default on
-Netlify and Vercel with a rewrite rule; for other hosts, add an equivalent rewrite.
+the host must serve `index.html` for unknown paths (an SPA fallback).
+
+- **Vercel:** `vercel.json` in this folder rewrites every path to `index.html`, so links such as
+  `/about` or `/ko/tutors` work when opened directly or refreshed. Set the Vercel project's
+  **Root Directory** to `smart-hakwon`, or Vercel will not find this file or `package.json`.
+- **Other hosts:** add an equivalent rewrite.
