@@ -13,6 +13,9 @@ export interface ScheduleColumn {
 export interface ScheduleBand {
   id: string;
   label: string;
+  /** Two-line tab text: curriculum name with its grades below. */
+  title?: string;
+  grades?: string;
   columns: ScheduleColumn[];
   rows: Record<string, string>[];
   /** Optional per-table column widths (CSS grid-template-columns). */
@@ -36,6 +39,8 @@ export const timetableTimetableEn: ScheduleBand[] = [
   {
     "id": "ib",
     "label": "G11–12 · IB Math",
+    "title": "IB",
+    "grades": "G11–12",
     "columns": [
       {
         "key": "c1",
@@ -172,6 +177,8 @@ export const timetableTimetableEn: ScheduleBand[] = [
   {
     "id": "igcse",
     "label": "G9–10 · IGCSE Math",
+    "title": "IGCSE",
+    "grades": "G9–10",
     "columns": [
       {
         "key": "c1",
@@ -292,6 +299,8 @@ export const timetableTimetableEn: ScheduleBand[] = [
   {
     "id": "lower",
     "label": "Primary – G8 Math",
+    "title": "Primary–G8",
+    "grades": "P3–G8",
     "columns": [
       {
         "key": "c1",
@@ -407,6 +416,8 @@ export const timetableTimetableKo: ScheduleBand[] = [
   {
     "id": "ib",
     "label": "G11–12 · IB 수학",
+    "title": "IB",
+    "grades": "G11–12",
     "columns": [
       {
         "key": "c1",
@@ -543,6 +554,8 @@ export const timetableTimetableKo: ScheduleBand[] = [
   {
     "id": "igcse",
     "label": "G9–10 · IGCSE 수학",
+    "title": "IGCSE",
+    "grades": "G9–10",
     "columns": [
       {
         "key": "c1",
@@ -663,6 +676,8 @@ export const timetableTimetableKo: ScheduleBand[] = [
   {
     "id": "lower",
     "label": "초등 – G8 수학",
+    "title": "초등–G8",
+    "grades": "P3–G8",
     "columns": [
       {
         "key": "c1",

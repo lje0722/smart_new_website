@@ -1,10 +1,8 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
-import { GradeTabs } from '../../components/GradeTabs';
+import { CurriculumTimetable } from '../../components/CurriculumTimetable';
 import { TimetableActions } from '../../components/TimetableActions';
-import { splitByGrade, timetableTimetableKo } from '../../content/timetables';
-
-const grades = splitByGrade(timetableTimetableKo);
+import { timetableTimetableKo } from '../../content/timetables';
 
 /**
  * 시간표 — Smart Hakwon
@@ -16,11 +14,11 @@ export default function TimetablePage() {
       <section className="page-hero">
         <Link className="crumb" to="/ko">홈 /{' '}<b>시간표</b></Link>
         <h1>정규반 시간표 · 2026년 8월–12월</h1>
-        <p>학년을 선택하면 모든 정규반의 요일·시간·담당 강사를 볼 수 있습니다.</p>
+        <p>커리큘럼과 학년을 선택하면 모든 정규반의 요일·시간·담당 강사를 볼 수 있습니다.</p>
       </section>
       <section className="section tint" id="timetable">
         <div className="wrap">
-          <GradeTabs ariaLabel="학년 선택" bands={grades} compact />
+          <CurriculumTimetable locale="ko" bands={timetableTimetableKo} />
           <TimetableActions locale="ko" />
           <div className="notes">
             <div className="note"><b>"Nov"반이란?</b>11월에 IB 시험을 보는 학생(ACSI, SJII, HCIS 등 1월 학기 시작 학교)을 위한 반입니다.</div>

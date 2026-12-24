@@ -1,4 +1,4 @@
-import { useId, useState } from 'react';
+import { useId, useState, type ReactNode } from 'react';
 import { ScheduleTable } from './ScheduleTable';
 import type { ScheduleBand } from '../content/timetables';
 
@@ -8,6 +8,8 @@ interface GradeTabsProps {
   bands: ScheduleBand[];
   /** Short labels (e.g. "G12"): several tabs share a row on phones. */
   compact?: boolean;
+  /** Replaces the default single table for the selected band. */
+  renderPanel?: (band: ScheduleBand, panelProps: { id: string; 'aria-labelledby': string }) => ReactNode;
 }
 
 /**
@@ -15,7 +17,7 @@ interface GradeTabsProps {
  * Buttons select which band's table is shown (same behaviour as the design's tabs).
  * Supports arrow-key navigation between tabs.
  */
-export function GradeTabs({ ariaLabel, bands, compact }: GradeTabsProps) {
+export function GradeTabs({ ariaLabel, bands, compact, renderPanel }: GradeTabsProps) {
   const [active, setActive] = useState(bands[0]?.id ?? '');
   const baseId = useId();
 
@@ -44,19 +46,22 @@ export function GradeTabs({ ariaLabel, bands, compact }: GradeTabsProps) {
               if (e.key === 'ArrowLeft') focusTab(i - 1);
             }}
           >
-            {band.label}
+            {band.title ?? band.label}
+            {band.grades && <small>{band.grades}</small>}
           </button>
         ))}
       </div>
       {bands.map((band) =>
-        band.id === active ? (
+        band.id !== active ? null : renderPanel ? (
+          renderPanel(band, { id: `${baseId}-panel-${band.id}`, 'aria-labelledby': `${baseId}-tab-${band.id}` })
+        ) : (
           <ScheduleTable
             key={band.id}
             id={`${baseId}-panel-${band.id}`}
             labelledBy={`${baseId}-tab-${band.id}`}
             band={band}
           />
-        ) : null,
+        ),
       )}
     </>
   );

@@ -1,10 +1,8 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
-import { GradeTabs } from '../../components/GradeTabs';
+import { CurriculumTimetable } from '../../components/CurriculumTimetable';
 import { TimetableActions } from '../../components/TimetableActions';
-import { splitByGrade, timetableTimetableEn } from '../../content/timetables';
-
-const grades = splitByGrade(timetableTimetableEn);
+import { timetableTimetableEn } from '../../content/timetables';
 
 /**
  * Timetable — Smart Hakwon
@@ -16,11 +14,11 @@ export default function TimetablePage() {
       <section className="page-hero">
         <Link className="crumb" to="/">Home /{' '}<b>Timetable</b></Link>
         <h1>Regular timetable · Aug – Dec 2026</h1>
-        <p>Pick your child's grade to see every regular class, day, time and tutor.</p>
+        <p>Pick a curriculum, then a grade, to see every regular class, day, time and tutor.</p>
       </section>
       <section className="section tint" id="timetable">
         <div className="wrap">
-          <GradeTabs ariaLabel="Grade" bands={grades} compact />
+          <CurriculumTimetable locale="en" bands={timetableTimetableEn} />
           <TimetableActions locale="en" />
           <div className="notes">
             <div className="note"><b>What are "Nov" classes?</b>For students taking the IB in the November session — January-intake schools such as ACSI, SJII and HCIS.</div>
