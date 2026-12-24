@@ -6,6 +6,8 @@ interface GradeTabsProps {
   /** Accessible name of the tab list, e.g. "Grade band". */
   ariaLabel: string;
   bands: ScheduleBand[];
+  /** Short labels (e.g. "G12"): several tabs share a row on phones. */
+  compact?: boolean;
 }
 
 /**
@@ -13,7 +15,7 @@ interface GradeTabsProps {
  * Buttons select which band's table is shown (same behaviour as the design's tabs).
  * Supports arrow-key navigation between tabs.
  */
-export function GradeTabs({ ariaLabel, bands }: GradeTabsProps) {
+export function GradeTabs({ ariaLabel, bands, compact }: GradeTabsProps) {
   const [active, setActive] = useState(bands[0]?.id ?? '');
   const baseId = useId();
 
@@ -25,7 +27,7 @@ export function GradeTabs({ ariaLabel, bands }: GradeTabsProps) {
 
   return (
     <>
-      <div className="tabs" role="tablist" aria-label={ariaLabel}>
+      <div className={compact ? 'tabs compact' : 'tabs'} role="tablist" aria-label={ariaLabel}>
         {bands.map((band, i) => (
           <button
             key={band.id}

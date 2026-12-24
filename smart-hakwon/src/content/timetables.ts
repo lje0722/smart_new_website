@@ -19,6 +19,19 @@ export interface ScheduleBand {
   gridTemplateColumns?: string;
 }
 
+/** Regroups grade bands into one tab per grade (G12, G11, …), in row order. */
+export function splitByGrade(bands: ScheduleBand[]): ScheduleBand[] {
+  const byGrade = new Map<string, ScheduleBand>();
+  for (const band of bands) {
+    for (const row of band.rows) {
+      const existing = byGrade.get(row.gr);
+      if (existing) existing.rows.push(row);
+      else byGrade.set(row.gr, { ...band, id: row.gr, label: row.gr, rows: [row] });
+    }
+  }
+  return [...byGrade.values()];
+}
+
 export const timetableTimetableEn: ScheduleBand[] = [
   {
     "id": "ib",

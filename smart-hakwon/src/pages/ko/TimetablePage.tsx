@@ -1,7 +1,10 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
 import { GradeTabs } from '../../components/GradeTabs';
-import { timetableTimetableKo } from '../../content/timetables';
+import { TimetableActions } from '../../components/TimetableActions';
+import { splitByGrade, timetableTimetableKo } from '../../content/timetables';
+
+const grades = splitByGrade(timetableTimetableKo);
 
 /**
  * 시간표 — Smart Hakwon
@@ -17,7 +20,8 @@ export default function TimetablePage() {
       </section>
       <section className="section tint" id="timetable">
         <div className="wrap">
-          <GradeTabs ariaLabel="학년 선택" bands={timetableTimetableKo} />
+          <GradeTabs ariaLabel="학년 선택" bands={grades} compact />
+          <TimetableActions locale="ko" />
           <div className="notes">
             <div className="note"><b>"Nov"반이란?</b>11월에 IB 시험을 보는 학생(ACSI, SJII, HCIS 등 1월 학기 시작 학교)을 위한 반입니다.</div>
             <div className="note"><b>등록 방법</b>카카오톡(smarthakwon) 또는 WhatsApp(+65 8382 1389)으로 문의해 주세요. 각 반은 최소 인원이 모이면 개강합니다.</div>

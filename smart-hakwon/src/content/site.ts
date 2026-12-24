@@ -88,6 +88,9 @@ export const ui: Record<
     naverBlog: string;
     kakao: string;
     formNotice: string;
+    askTimetable: string;
+    kakaoButton: string;
+    kakaoPending: string;
   }
 > = {
   en: {
@@ -100,6 +103,9 @@ export const ui: Record<
     kakao: 'KakaoTalk: smarthakwon',
     formNotice:
       'Thank you! (Preview build: this form is not connected yet — please message us on KakaoTalk or WhatsApp.)',
+    askTimetable: 'Not sure which class fits? Ask us.',
+    kakaoButton: 'KakaoTalk',
+    kakaoPending: 'KakaoTalk (soon)',
   },
   ko: {
     cta: '상담 신청',
@@ -111,6 +117,9 @@ export const ui: Record<
     kakao: '카카오톡: smarthakwon',
     formNotice:
       '감사합니다! (미리보기 버전: 아직 폼이 연결되지 않았습니다 — 카카오톡 또는 WhatsApp으로 문의해 주세요.)',
+    askTimetable: '우리 아이에게 맞는 반이 궁금하신가요?',
+    kakaoButton: '카카오톡',
+    kakaoPending: '카카오톡 (준비 중)',
   },
 };
 
@@ -119,6 +128,9 @@ export const contact = {
   addressLine1: '545 Orchard Road, #08-10,',
   addressLine2: 'Far East Shopping Centre, Singapore 238882',
   phone: '+65 8382 1389',
+  whatsappUrl: 'https://wa.me/6583821389',
+  /** KakaoTalk channel link. Leave empty until the academy provides it. */
+  kakaoUrl: '',
   email: 'enquiry@smarthakwon.com',
   instagram: 'https://www.instagram.com/smarthakwon_/',
   naverBlog: 'https://blog.naver.com/smarthakwon',
