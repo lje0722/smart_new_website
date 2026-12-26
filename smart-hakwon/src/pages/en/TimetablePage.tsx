@@ -25,6 +25,7 @@ export default function TimetablePage() {
             <div className="note"><b>What do A, B and C mean?</b>Some grades have more than one level, shown as A, B or C. Not sure which one fits? Tell us your child's grade and school and we will suggest a class.</div>
             <div className="note" id="fees"><b>Fees</b>Fees depend on the course. Message us with your child's grade for the exact fee.</div>
             <div className="note"><b>What are "Nov" classes?</b>For students taking the IB in the November session — January-intake schools such as ACSI, SJII and HCIS.</div>
+            <div className="note"><b>Class size</b>Classes have 7 to 15 students, depending on the course.</div>
             <div className="note"><b>How to register</b>Message us on KakaoTalk (smarthakwon) or WhatsApp (+65 8382 1389). Each class opens once it reaches the minimum number of students.</div>
           </div>
         </div>

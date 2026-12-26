@@ -98,10 +98,6 @@ h1,h2,h3{margin:0;color:var(--navy)}
 .page-hero+.section.tint{padding-top:16px}
 .crumb{font-size:13px;color:var(--muted)}.crumb b{color:var(--accent);font-weight:600}
 
-/* trust */
-.trust{padding:28px var(--pad);border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:72px;flex-wrap:wrap;text-align:center}
-.trust b{display:block;font-family:var(--serif);font-size:24px;color:var(--navy)}
-.trust span{font-size:13px;color:var(--muted)}
 
 .visit{margin:0;padding:16px 20px;background:var(--tint);border-radius:12px;font-size:14.5px;color:var(--body)}
 
@@ -299,8 +295,6 @@ form.f .fgroup:first-child{margin-top:0;border-top:none;padding-top:0}
   .g2,.g3,.g4,.g5{grid-template-columns:1fr}
   .facts-row{grid-template-columns:1fr 1fr}
   .jobcard{padding:24px}
-  .trust{gap:24px 32px}
-  .trust>div{flex:1 1 40%}
   .summer{padding:32px 22px;gap:28px}
   .summer h2{font-size:26px}
   .fr{flex-direction:column}
