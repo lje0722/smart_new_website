@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
 import heroImg from '../../assets/about-classroom.jpg';
+import studyRoomImg from '../../assets/study-room.jpg';
 
 /**
  * Home — Smart Hakwon
@@ -15,7 +16,7 @@ export default function HomePage() {
             <span className="pill">ORCHARD ROAD, SINGAPORE · SINCE 2016</span>
             <h1>IB &amp; IGCSE Math, taught by people who know the syllabus</h1>
             <p className="ko" lang="ko">IB/IGCSE Math specialists since 2017 — regular classes for international-school students</p>
-            <p className="lead">From Primary to Grade 12, from IGCSE Additional Math to IB Math AA HL. Small classes of 7, larger classes of up to 15, and a study room our students can use whenever they need it.</p>
+            <p className="lead">From Primary to Grade 12, from IGCSE Additional Math to IB Math AA HL. Regular classes meet once a week for 120 minutes, with 7 to 15 students per class.</p>
             <div className="actions"><Link className="btn btn-primary" to="/timetable">View Timetable</Link><Link className="btn btn-ghost" to="/contact">Contact Us</Link></div>
           </div>
           <img className="photo hero-img" src={heroImg} alt="A Smart Hakwon tutor teaching a class at the whiteboard" width="2541" height="1000" />
@@ -25,7 +26,7 @@ export default function HomePage() {
         <div><b>Since 2016</b><span>On Orchard Road</span></div>
         <div><b>5 tutors</b><span>Every background published</span></div>
         <div><b>7–15 students</b><span>Per class, by course</span></div>
-        <div><b>Study room</b><span>Open to our students</span></div>
+        <div><b>120 minutes</b><span>Once a week</span></div>
       </div>
       <section className="section">
         <div className="wrap">
@@ -33,11 +34,11 @@ export default function HomePage() {
             <span className="eyebrow">Why Smart Hakwon</span>
             <h2>What you get at Smart Hakwon</h2>
           </div>
-          <div className="grid g4">
+          <div className="grid g3">
             <div className="card">
               <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5Z" /><path d="M6 10.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5" /></svg></div>
               <h3>Classes by level</h3>
-              <p>Within a grade, classes run at different levels (S, A, B, C), so students learn at a pace that fits them.</p>
+              <p>Grades with several classes are split into levels such as A, B and C, so students learn at a pace that fits them.</p>
             </div>
             <div className="card">
               <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -52,11 +53,6 @@ export default function HomePage() {
               <h3>Know who teaches</h3>
               <p>Our tutors studied at Imperial College London, Oxford, Columbia and NUS. See each tutor's degrees and experience.</p>
               <Link className="link" to="/tutors">Meet the tutors →</Link>
-            </div>
-            <div className="card">
-              <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></div>
-              <h3>A study room of our own</h3>
-              <p>Students can come in to study before or after class, or on days without a lesson.</p>
             </div>
           </div>
         </div>
@@ -88,6 +84,19 @@ export default function HomePage() {
               <p>Focused courses for Grade 5–12 during the school holidays.</p>
               <span className="link">See intensive class →</span>
             </Link>
+          </div>
+        </div>
+      </section>
+      <section className="section">
+        <div className="wrap split study">
+          <img src={studyRoomImg} alt="The Smart Hakwon study room, with rows of desks facing a window" width="1080" height="720" loading="lazy" />
+          <div>
+            <span className="eyebrow">Beyond class</span>
+            <h2>Study habits, built between lessons</h2>
+            <h3>Study room</h3>
+            <p>Our students can come in to study before or after class, or on days without a lesson.</p>
+            <h3>Zoom Dok: one hour, every day</h3>
+            <p>Students and tutors join the same Zoom room for an hour of self-study. Each student sets their own goal for the day, then works on it until the hour is up.</p>
           </div>
         </div>
       </section>

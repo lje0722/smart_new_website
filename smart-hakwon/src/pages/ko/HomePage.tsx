@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
 import heroImg from '../../assets/about-classroom.jpg';
+import studyRoomImg from '../../assets/study-room.jpg';
 
 /**
  * 홈 — Smart Hakwon
@@ -15,7 +16,7 @@ export default function HomePage() {
             <span className="pill">싱가포르 오차드 로드 · 2016년 설립</span>
             <h1>IB·IGCSE 수학, 커리큘럼을 정확히 아는 강사에게</h1>
             <p className="ko" lang="ko">2017년부터 IB·IGCSE 수학 전문 — 국제학교 학생을 위한 정규반</p>
-            <p className="lead">초등부터 Grade 12까지, IGCSE Additional Math부터 IB Math AA HL까지. 7명 소규모 반부터 최대 15명 반까지 운영하고, 재원생이 필요할 때 쓰는 자습실이 있습니다.</p>
+            <p className="lead">초등부터 Grade 12까지, IGCSE Additional Math부터 IB Math AA HL까지. 정규반은 주 1회 120분 수업이며, 한 반은 7~15명입니다.</p>
             <div className="actions"><Link className="btn btn-primary" to="/ko/timetable">시간표 보기</Link><Link className="btn btn-ghost" to="/ko/contact">상담 문의</Link></div>
           </div>
           <img className="photo hero-img" src={heroImg} alt="스마트학원 강사가 화이트보드 앞에서 수업하는 모습" width="2541" height="1000" />
@@ -25,7 +26,7 @@ export default function HomePage() {
         <div><b>2016년부터</b><span>오차드 로드에서</span></div>
         <div><b>강사 5명</b><span>학력과 경력 공개</span></div>
         <div><b>한 반 7–15명</b><span>과정별로 다름</span></div>
-        <div><b>자습실</b><span>재원생 이용</span></div>
+        <div><b>120분 수업</b><span>주 1회</span></div>
       </div>
       <section className="section">
         <div className="wrap">
@@ -33,11 +34,11 @@ export default function HomePage() {
             <span className="eyebrow">스마트학원을 선택하는 이유</span>
             <h2>스마트학원에서는 이렇게 배웁니다</h2>
           </div>
-          <div className="grid g4">
+          <div className="grid g3">
             <div className="card">
               <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5Z" /><path d="M6 10.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5" /></svg></div>
               <h3>학년별 단계 수업</h3>
-              <p>같은 학년도 S, A, B, C 단계로 반을 나눠 학생에게 맞는 속도로 배웁니다.</p>
+              <p>반이 여러 개인 학년은 A, B, C 등 단계로 나눠 학생에게 맞는 속도로 배웁니다.</p>
             </div>
             <div className="card">
               <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -52,11 +53,6 @@ export default function HomePage() {
               <h3>누가 가르치는지 공개합니다</h3>
               <p>Imperial College London, Oxford, Columbia, NUS 출신 강사진입니다. 강사별 학력과 경력을 확인하세요.</p>
               <Link className="link" to="/ko/tutors">강사진 보기 →</Link>
-            </div>
-            <div className="card">
-              <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></div>
-              <h3>언제든 쓰는 자습실</h3>
-              <p>수업 전후는 물론 수업이 없는 날에도 재원생이 와서 공부할 수 있습니다.</p>
             </div>
           </div>
         </div>
@@ -88,6 +84,19 @@ export default function HomePage() {
               <p>Grade 5–12 대상 방학 집중 과정입니다.</p>
               <span className="link">방학 특강 보기 →</span>
             </Link>
+          </div>
+        </div>
+      </section>
+      <section className="section">
+        <div className="wrap split study">
+          <img src={studyRoomImg} alt="창가를 향해 책상이 놓인 스마트학원 자습실" width="1080" height="720" loading="lazy" />
+          <div>
+            <span className="eyebrow">수업 밖에서도</span>
+            <h2>공부 습관까지 함께 만듭니다</h2>
+            <h3>자습실</h3>
+            <p>수업 전후는 물론 수업이 없는 날에도 재원생이 와서 공부할 수 있습니다.</p>
+            <h3>매일 1시간, Zoom Dok</h3>
+            <p>선생님과 학생들이 같은 Zoom 방에 모여 1시간 동안 자율학습을 합니다. 각자 그날 공부할 내용을 정하고, 끝날 때까지 집중합니다.</p>
           </div>
         </div>
       </section>

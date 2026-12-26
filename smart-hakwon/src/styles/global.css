@@ -185,6 +185,11 @@ h1,h2,h3{margin:0;color:var(--navy)}
 /* split / contact */
 .split{display:flex;gap:64px;flex-wrap:wrap}
 .split>*{flex:1 1 420px}
+.study{align-items:center}
+.study img{min-width:0;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:20px}
+.study h2{font-family:var(--serif);font-size:34px;line-height:1.25;margin:10px 0 8px}
+.study h3{font-size:17px;margin-top:22px}
+.study p{margin:6px 0 0;color:var(--muted);font-size:15.5px}
 .info{display:flex;flex-direction:column;gap:22px}
 .info h2{font-family:var(--serif);font-size:32px;line-height:1.25}
 .row{display:flex;gap:14px;align-items:flex-start;font-size:15px}
@@ -287,7 +292,9 @@ form.f .fgroup:first-child{margin-top:0;border-top:none;padding-top:0}
   .hero h1{font-size:34px}
   .page-hero{padding:44px var(--pad) 40px}
   .page-hero h1{font-size:30px}
-  .head h2,.info h2{font-size:26px}
+  .head h2,.info h2,.study h2{font-size:26px}
+  .split.study{gap:32px}
+  .split.study>*{flex:1 1 100%}
   .g2,.g3,.g4,.g5{grid-template-columns:1fr}
   .facts-row{grid-template-columns:1fr 1fr}
   .jobcard{padding:24px}
