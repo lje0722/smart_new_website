@@ -80,9 +80,17 @@ export const timetableTimetableEn: ScheduleBand[] = [
       {
         "c1": "IB Math AA HL",
         "gr": "G12",
-        "cl": "Nov",
-        "dy": "Tue",
-        "tm": "19:15–21:15",
+        "cl": "Nov A",
+        "dy": "Sun",
+        "tm": "16:15–18:15",
+        "tut": "Sunny"
+      },
+      {
+        "c1": "IB Math AA HL",
+        "gr": "G12",
+        "cl": "Nov B",
+        "dy": "Sat",
+        "tm": "16:15–18:15",
         "tut": "Sunny"
       },
       {
@@ -112,6 +120,14 @@ export const timetableTimetableEn: ScheduleBand[] = [
       {
         "c1": "IB Math AA SL",
         "gr": "G12",
+        "cl": "Nov",
+        "dy": "Thu",
+        "tm": "19:15–21:15",
+        "tut": "Alex"
+      },
+      {
+        "c1": "IB Math AA SL",
+        "gr": "G12",
         "cl": "Combined",
         "dy": "Fri",
         "tm": "19:15–21:15",
@@ -120,25 +136,17 @@ export const timetableTimetableEn: ScheduleBand[] = [
       {
         "c1": "IB Math AA HL",
         "gr": "G11",
-        "cl": "Nov A",
-        "dy": "Sun",
-        "tm": "16:15–18:15",
-        "tut": "Sunny"
-      },
-      {
-        "c1": "IB Math AA HL",
-        "gr": "G11",
-        "cl": "Nov B",
+        "cl": "Nov",
         "dy": "Sat",
-        "tm": "16:15–18:15",
-        "tut": "Sunny"
+        "tm": "09:00–11:00",
+        "tut": "Alex"
       },
       {
         "c1": "IB Math AA HL",
         "gr": "G11",
         "cl": "OFS",
         "dy": "Sat",
-        "tm": "09:00–11:00",
+        "tm": "11:15–13:15",
         "tut": "Alex"
       },
       {
@@ -168,10 +176,10 @@ export const timetableTimetableEn: ScheduleBand[] = [
       {
         "c1": "IB Math AA SL",
         "gr": "G11",
-        "cl": "Nov",
-        "dy": "Thu",
+        "cl": "CIS",
+        "dy": "Wed",
         "tm": "19:15–21:15",
-        "tut": "Alex"
+        "tut": "Grover"
       },
       {
         "c1": "IB Math AA SL",
@@ -180,6 +188,14 @@ export const timetableTimetableEn: ScheduleBand[] = [
         "dy": "Mon",
         "tm": "19:15–21:15",
         "tut": "Alex"
+      },
+      {
+        "c1": "Additional Math",
+        "gr": "G11",
+        "cl": "Nov",
+        "dy": "Sat",
+        "tm": "11:15–13:15",
+        "tut": "Serena"
       }
     ]
   },
@@ -225,6 +241,14 @@ export const timetableTimetableEn: ScheduleBand[] = [
       {
         "c1": "Additional Math",
         "gr": "G10",
+        "cl": "Class S",
+        "dy": "Tue",
+        "tm": "17:00–19:00",
+        "tut": "Alex"
+      },
+      {
+        "c1": "Additional Math",
+        "gr": "G10",
         "cl": "Class A",
         "dy": "Fri",
         "tm": "17:00–19:00",
@@ -249,18 +273,10 @@ export const timetableTimetableEn: ScheduleBand[] = [
       {
         "c1": "Additional Math",
         "gr": "G10",
-        "cl": "Nov",
-        "dy": "Sat",
-        "tm": "11:15–13:15",
-        "tut": "Alex"
-      },
-      {
-        "c1": "Additional Math",
-        "gr": "G10",
-        "cl": "Class S",
-        "dy": "Tue",
-        "tm": "17:00–19:00",
-        "tut": "Alex"
+        "cl": "Class D",
+        "dy": "Thu",
+        "tm": "19:15–21:15",
+        "tut": "Serena"
       },
       {
         "c1": "Additional Math",
@@ -268,6 +284,14 @@ export const timetableTimetableEn: ScheduleBand[] = [
         "cl": "Advanced Nov",
         "dy": "Sat",
         "tm": "14:00–16:00",
+        "tut": "Alex"
+      },
+      {
+        "c1": "Additional Math",
+        "gr": "G9",
+        "cl": "Class S",
+        "dy": "Tue",
+        "tm": "19:15–21:15",
         "tut": "Alex"
       },
       {
@@ -292,14 +316,6 @@ export const timetableTimetableEn: ScheduleBand[] = [
         "cl": "Class C",
         "dy": "Sat",
         "tm": "09:00–11:00",
-        "tut": "Sunny"
-      },
-      {
-        "c1": "Extended Math",
-        "gr": "G9",
-        "cl": "—",
-        "dy": "Tue",
-        "tm": "19:15–21:15",
         "tut": "Sunny"
       }
     ]
@@ -346,9 +362,25 @@ export const timetableTimetableEn: ScheduleBand[] = [
       {
         "c1": "Math",
         "gr": "G8",
+        "cl": "Class A2",
+        "dy": "Tue",
+        "tm": "19:15–21:15",
+        "tut": "Serena"
+      },
+      {
+        "c1": "Math",
+        "gr": "G8",
         "cl": "Class B",
         "dy": "Sat",
         "tm": "14:00–16:00",
+        "tut": "Serena"
+      },
+      {
+        "c1": "Math",
+        "gr": "G7",
+        "cl": "Nov",
+        "dy": "Wed",
+        "tm": "17:00–19:00",
         "tut": "Serena"
       },
       {
@@ -365,7 +397,7 @@ export const timetableTimetableEn: ScheduleBand[] = [
         "cl": "Class B",
         "dy": "Sat",
         "tm": "16:15–18:15",
-        "tut": "Nidhi"
+        "tut": "Serena"
       },
       {
         "c1": "Math",
@@ -377,18 +409,18 @@ export const timetableTimetableEn: ScheduleBand[] = [
       },
       {
         "c1": "Math",
-        "gr": "G7",
-        "cl": "Nov",
-        "dy": "Wed",
+        "gr": "G6",
+        "cl": "Class A",
+        "dy": "Thu",
         "tm": "17:00–19:00",
-        "tut": "Serena"
+        "tut": "Nidhi"
       },
       {
         "c1": "Math",
         "gr": "G6",
-        "cl": "—",
-        "dy": "Thu",
-        "tm": "17:00–19:00",
+        "cl": "Class B",
+        "dy": "Sun",
+        "tm": "11:15–13:15",
         "tut": "Nidhi"
       },
       {
@@ -405,6 +437,14 @@ export const timetableTimetableEn: ScheduleBand[] = [
         "cl": "Class B",
         "dy": "Tue",
         "tm": "17:00–19:00",
+        "tut": "Serena"
+      },
+      {
+        "c1": "Pre-Algebra",
+        "gr": "G5",
+        "cl": "Class B2",
+        "dy": "Sat",
+        "tm": "09:00–11:00",
         "tut": "Serena"
       }
     ]
@@ -446,9 +486,17 @@ export const timetableTimetableKo: ScheduleBand[] = [
       {
         "c1": "IB Math AA HL",
         "gr": "G12",
-        "cl": "Nov",
-        "dy": "화",
-        "tm": "19:15–21:15",
+        "cl": "Nov A",
+        "dy": "일",
+        "tm": "16:15–18:15",
+        "tut": "Sunny"
+      },
+      {
+        "c1": "IB Math AA HL",
+        "gr": "G12",
+        "cl": "Nov B",
+        "dy": "토",
+        "tm": "16:15–18:15",
         "tut": "Sunny"
       },
       {
@@ -478,6 +526,14 @@ export const timetableTimetableKo: ScheduleBand[] = [
       {
         "c1": "IB Math AA SL",
         "gr": "G12",
+        "cl": "Nov",
+        "dy": "목",
+        "tm": "19:15–21:15",
+        "tut": "Alex"
+      },
+      {
+        "c1": "IB Math AA SL",
+        "gr": "G12",
         "cl": "통합반",
         "dy": "금",
         "tm": "19:15–21:15",
@@ -486,25 +542,17 @@ export const timetableTimetableKo: ScheduleBand[] = [
       {
         "c1": "IB Math AA HL",
         "gr": "G11",
-        "cl": "Nov A",
-        "dy": "일",
-        "tm": "16:15–18:15",
-        "tut": "Sunny"
-      },
-      {
-        "c1": "IB Math AA HL",
-        "gr": "G11",
-        "cl": "Nov B",
+        "cl": "Nov",
         "dy": "토",
-        "tm": "16:15–18:15",
-        "tut": "Sunny"
+        "tm": "09:00–11:00",
+        "tut": "Alex"
       },
       {
         "c1": "IB Math AA HL",
         "gr": "G11",
         "cl": "OFS",
         "dy": "토",
-        "tm": "09:00–11:00",
+        "tm": "11:15–13:15",
         "tut": "Alex"
       },
       {
@@ -534,10 +582,10 @@ export const timetableTimetableKo: ScheduleBand[] = [
       {
         "c1": "IB Math AA SL",
         "gr": "G11",
-        "cl": "Nov",
-        "dy": "목",
+        "cl": "CIS",
+        "dy": "수",
         "tm": "19:15–21:15",
-        "tut": "Alex"
+        "tut": "Grover"
       },
       {
         "c1": "IB Math AA SL",
@@ -546,6 +594,14 @@ export const timetableTimetableKo: ScheduleBand[] = [
         "dy": "월",
         "tm": "19:15–21:15",
         "tut": "Alex"
+      },
+      {
+        "c1": "Additional Math",
+        "gr": "G11",
+        "cl": "Nov",
+        "dy": "토",
+        "tm": "11:15–13:15",
+        "tut": "Serena"
       }
     ]
   },
@@ -591,6 +647,14 @@ export const timetableTimetableKo: ScheduleBand[] = [
       {
         "c1": "Additional Math",
         "gr": "G10",
+        "cl": "S반",
+        "dy": "화",
+        "tm": "17:00–19:00",
+        "tut": "Alex"
+      },
+      {
+        "c1": "Additional Math",
+        "gr": "G10",
         "cl": "A반",
         "dy": "금",
         "tm": "17:00–19:00",
@@ -615,18 +679,10 @@ export const timetableTimetableKo: ScheduleBand[] = [
       {
         "c1": "Additional Math",
         "gr": "G10",
-        "cl": "Nov",
-        "dy": "토",
-        "tm": "11:15–13:15",
-        "tut": "Alex"
-      },
-      {
-        "c1": "Additional Math",
-        "gr": "G10",
-        "cl": "S반",
-        "dy": "화",
-        "tm": "17:00–19:00",
-        "tut": "Alex"
+        "cl": "D반",
+        "dy": "목",
+        "tm": "19:15–21:15",
+        "tut": "Serena"
       },
       {
         "c1": "Additional Math",
@@ -634,6 +690,14 @@ export const timetableTimetableKo: ScheduleBand[] = [
         "cl": "Advanced Nov",
         "dy": "토",
         "tm": "14:00–16:00",
+        "tut": "Alex"
+      },
+      {
+        "c1": "Additional Math",
+        "gr": "G9",
+        "cl": "S반",
+        "dy": "화",
+        "tm": "19:15–21:15",
         "tut": "Alex"
       },
       {
@@ -658,14 +722,6 @@ export const timetableTimetableKo: ScheduleBand[] = [
         "cl": "C반",
         "dy": "토",
         "tm": "09:00–11:00",
-        "tut": "Sunny"
-      },
-      {
-        "c1": "Extended Math",
-        "gr": "G9",
-        "cl": "—",
-        "dy": "화",
-        "tm": "19:15–21:15",
         "tut": "Sunny"
       }
     ]
@@ -712,9 +768,25 @@ export const timetableTimetableKo: ScheduleBand[] = [
       {
         "c1": "수학",
         "gr": "G8",
+        "cl": "A2반",
+        "dy": "화",
+        "tm": "19:15–21:15",
+        "tut": "Serena"
+      },
+      {
+        "c1": "수학",
+        "gr": "G8",
         "cl": "B반",
         "dy": "토",
         "tm": "14:00–16:00",
+        "tut": "Serena"
+      },
+      {
+        "c1": "수학",
+        "gr": "G7",
+        "cl": "Nov",
+        "dy": "수",
+        "tm": "17:00–19:00",
         "tut": "Serena"
       },
       {
@@ -731,7 +803,7 @@ export const timetableTimetableKo: ScheduleBand[] = [
         "cl": "B반",
         "dy": "토",
         "tm": "16:15–18:15",
-        "tut": "Nidhi"
+        "tut": "Serena"
       },
       {
         "c1": "수학",
@@ -743,18 +815,18 @@ export const timetableTimetableKo: ScheduleBand[] = [
       },
       {
         "c1": "수학",
-        "gr": "G7",
-        "cl": "Nov",
-        "dy": "수",
+        "gr": "G6",
+        "cl": "A반",
+        "dy": "목",
         "tm": "17:00–19:00",
-        "tut": "Serena"
+        "tut": "Nidhi"
       },
       {
         "c1": "수학",
         "gr": "G6",
-        "cl": "—",
-        "dy": "목",
-        "tm": "17:00–19:00",
+        "cl": "B반",
+        "dy": "일",
+        "tm": "11:15–13:15",
         "tut": "Nidhi"
       },
       {
@@ -771,6 +843,14 @@ export const timetableTimetableKo: ScheduleBand[] = [
         "cl": "B반",
         "dy": "화",
         "tm": "17:00–19:00",
+        "tut": "Serena"
+      },
+      {
+        "c1": "Pre-Algebra",
+        "gr": "G5",
+        "cl": "B2반",
+        "dy": "토",
+        "tm": "09:00–11:00",
         "tut": "Serena"
       }
     ]
@@ -807,51 +887,58 @@ export const intensiveTimetableEn: ScheduleBand[] = [
     "rows": [
       {
         "gr": "G12",
-        "c1": "IB Math AA HL (OFS)",
+        "c1": "IB Math AA HL (UWC Dover)",
         "dy": "Mon / Wed / Fri",
         "tm": "09:00–11:00",
         "tut": "Sunny"
       },
       {
         "gr": "G12",
+        "c1": "IB Math AA HL (OFS)",
+        "dy": "Tue / Thu / Sat / Sun",
+        "tm": "09:00–11:00",
+        "tut": "Sunny"
+      },
+      {
+        "gr": "G12",
+        "c1": "IB Math AA SL",
+        "dy": "Mon / Wed / Fri",
+        "tm": "09:00–11:00",
+        "tut": "Alex"
+      },
+      {
+        "gr": "G11",
+        "c1": "IB Math AA HL (Nov A)",
+        "dy": "Mon / Wed / Fri",
+        "tm": "14:00–16:00",
+        "tut": "Sunny"
+      },
+      {
+        "gr": "G11",
+        "c1": "IB Math AA HL (Nov B)",
+        "dy": "Mon / Wed / Fri",
+        "tm": "11:15–13:15",
+        "tut": "Sunny"
+      },
+      {
+        "gr": "G11",
         "c1": "IB Math AA HL (UWC Dover)",
         "dy": "Tue / Thu / Sat",
-        "tm": "09:00–11:00",
+        "tm": "11:15–13:15",
         "tut": "Sunny"
-      },
-      {
-        "gr": "G12",
-        "c1": "IB Math AA HL",
-        "dy": "Tue / Thu / Sat",
-        "tm": "16:15–18:15",
-        "tut": "Sunny"
-      },
-      {
-        "gr": "G12",
-        "c1": "IB Math AA SL",
-        "dy": "Tue / Thu",
-        "tm": "09:00–11:00",
-        "tut": "Alex"
       },
       {
         "gr": "G11",
-        "c1": "IB Math AA HL · Class A",
+        "c1": "IB Math AA HL (OFS · UWC East)",
         "dy": "Tue / Thu / Sat",
         "tm": "11:15–13:15",
         "tut": "Alex"
       },
       {
         "gr": "G11",
-        "c1": "IB Math AA HL · Class B",
-        "dy": "Mon / Wed / Fri",
-        "tm": "11:15–13:15",
-        "tut": "Sunny"
-      },
-      {
-        "gr": "G11",
         "c1": "IB Math AA SL",
-        "dy": "Mon / Fri",
-        "tm": "09:00–11:00",
+        "dy": "Tue / Thu / Sat",
+        "tm": "14:00–16:00",
         "tut": "Alex"
       }
     ],
@@ -886,17 +973,59 @@ export const intensiveTimetableEn: ScheduleBand[] = [
     "rows": [
       {
         "gr": "G10",
-        "c1": "Additional Math",
+        "c1": "Additional Math · Classes S/A/B",
+        "dy": "Mon / Wed / Fri",
+        "tm": "11:15–13:15",
+        "tut": "Alex"
+      },
+      {
+        "gr": "G10",
+        "c1": "Additional Math · Class C",
+        "dy": "Tue / Thu / Sat",
+        "tm": "14:00–16:00",
+        "tut": "Sunny"
+      },
+      {
+        "gr": "G10",
+        "c1": "Additional Math · Nov (first 3 weeks)",
+        "dy": "Tue / Thu",
+        "tm": "14:00–16:00",
+        "tut": "Grover"
+      },
+      {
+        "gr": "G10",
+        "c1": "Additional Math · Nov (first 3 weeks)",
+        "dy": "Sun",
+        "tm": "16:15–18:15",
+        "tut": "Grover"
+      },
+      {
+        "gr": "G10",
+        "c1": "Additional Math · Nov (last 2 weeks)",
+        "dy": "Mon / Wed / Fri",
+        "tm": "14:00–16:00",
+        "tut": "Grover"
+      },
+      {
+        "gr": "G9",
+        "c1": "Additional Math · Advanced Nov",
         "dy": "Mon / Fri",
+        "tm": "14:00–16:00",
+        "tut": "Alex"
+      },
+      {
+        "gr": "G9",
+        "c1": "Additional Math · Class 1",
+        "dy": "Tue / Thu / Sat",
         "tm": "16:15–18:15",
         "tut": "Alex"
       },
       {
         "gr": "G9",
-        "c1": "Additional Math",
-        "dy": "Mon / Fri",
-        "tm": "11:15–13:15",
-        "tut": "Alex"
+        "c1": "Math · Class 2",
+        "dy": "Tue / Thu / Sat",
+        "tm": "09:00–11:00",
+        "tut": "Serena"
       }
     ],
     "gridTemplateColumns": ".5fr 1.6fr 1.2fr 1.2fr .8fr"
@@ -931,16 +1060,23 @@ export const intensiveTimetableEn: ScheduleBand[] = [
       {
         "gr": "G8",
         "c1": "Math",
-        "dy": "Mon / Fri",
-        "tm": "14:00–16:00",
+        "dy": "Tue / Thu / Sat",
+        "tm": "11:15–13:15",
         "tut": "Serena"
       },
       {
-        "gr": "G5",
-        "c1": "Pre-Algebra",
-        "dy": "Tue / Sat",
-        "tm": "14:00–16:00 or 09:00–11:00",
-        "tut": "Serena"
+        "gr": "G7",
+        "c1": "Math",
+        "dy": "Tue / Thu / Sat",
+        "tm": "14:00–16:00",
+        "tut": "Nidhi"
+      },
+      {
+        "gr": "G6",
+        "c1": "Math",
+        "dy": "Tue / Thu / Sat",
+        "tm": "16:15–18:15",
+        "tut": "Nidhi"
       }
     ],
     "gridTemplateColumns": ".5fr 1.6fr 1.2fr 1.2fr .8fr"
@@ -977,51 +1113,58 @@ export const intensiveTimetableKo: ScheduleBand[] = [
     "rows": [
       {
         "gr": "G12",
-        "c1": "IB Math AA HL (OFS)",
+        "c1": "IB Math AA HL (UWC Dover)",
         "dy": "월 / 수 / 금",
         "tm": "09:00–11:00",
         "tut": "Sunny"
       },
       {
         "gr": "G12",
+        "c1": "IB Math AA HL (OFS)",
+        "dy": "화 / 목 / 토 / 일",
+        "tm": "09:00–11:00",
+        "tut": "Sunny"
+      },
+      {
+        "gr": "G12",
+        "c1": "IB Math AA SL",
+        "dy": "월 / 수 / 금",
+        "tm": "09:00–11:00",
+        "tut": "Alex"
+      },
+      {
+        "gr": "G11",
+        "c1": "IB Math AA HL (Nov A)",
+        "dy": "월 / 수 / 금",
+        "tm": "14:00–16:00",
+        "tut": "Sunny"
+      },
+      {
+        "gr": "G11",
+        "c1": "IB Math AA HL (Nov B)",
+        "dy": "월 / 수 / 금",
+        "tm": "11:15–13:15",
+        "tut": "Sunny"
+      },
+      {
+        "gr": "G11",
         "c1": "IB Math AA HL (UWC Dover)",
         "dy": "화 / 목 / 토",
-        "tm": "09:00–11:00",
+        "tm": "11:15–13:15",
         "tut": "Sunny"
-      },
-      {
-        "gr": "G12",
-        "c1": "IB Math AA HL",
-        "dy": "화 / 목 / 토",
-        "tm": "16:15–18:15",
-        "tut": "Sunny"
-      },
-      {
-        "gr": "G12",
-        "c1": "IB Math AA SL",
-        "dy": "화 / 목",
-        "tm": "09:00–11:00",
-        "tut": "Alex"
       },
       {
         "gr": "G11",
-        "c1": "IB Math AA HL · A반",
+        "c1": "IB Math AA HL (OFS · UWC East)",
         "dy": "화 / 목 / 토",
         "tm": "11:15–13:15",
         "tut": "Alex"
       },
       {
         "gr": "G11",
-        "c1": "IB Math AA HL · B반",
-        "dy": "월 / 수 / 금",
-        "tm": "11:15–13:15",
-        "tut": "Sunny"
-      },
-      {
-        "gr": "G11",
         "c1": "IB Math AA SL",
-        "dy": "월 / 금",
-        "tm": "09:00–11:00",
+        "dy": "화 / 목 / 토",
+        "tm": "14:00–16:00",
         "tut": "Alex"
       }
     ],
@@ -1056,17 +1199,59 @@ export const intensiveTimetableKo: ScheduleBand[] = [
     "rows": [
       {
         "gr": "G10",
-        "c1": "Additional Math",
+        "c1": "Additional Math · S/A/B반",
+        "dy": "월 / 수 / 금",
+        "tm": "11:15–13:15",
+        "tut": "Alex"
+      },
+      {
+        "gr": "G10",
+        "c1": "Additional Math · C반",
+        "dy": "화 / 목 / 토",
+        "tm": "14:00–16:00",
+        "tut": "Sunny"
+      },
+      {
+        "gr": "G10",
+        "c1": "Additional Math · Nov (첫 3주)",
+        "dy": "화 / 목",
+        "tm": "14:00–16:00",
+        "tut": "Grover"
+      },
+      {
+        "gr": "G10",
+        "c1": "Additional Math · Nov (첫 3주)",
+        "dy": "일",
+        "tm": "16:15–18:15",
+        "tut": "Grover"
+      },
+      {
+        "gr": "G10",
+        "c1": "Additional Math · Nov (이후 2주)",
+        "dy": "월 / 수 / 금",
+        "tm": "14:00–16:00",
+        "tut": "Grover"
+      },
+      {
+        "gr": "G9",
+        "c1": "Additional Math · Advanced Nov",
         "dy": "월 / 금",
+        "tm": "14:00–16:00",
+        "tut": "Alex"
+      },
+      {
+        "gr": "G9",
+        "c1": "Additional Math · 1반",
+        "dy": "화 / 목 / 토",
         "tm": "16:15–18:15",
         "tut": "Alex"
       },
       {
         "gr": "G9",
-        "c1": "Additional Math",
-        "dy": "월 / 금",
-        "tm": "11:15–13:15",
-        "tut": "Alex"
+        "c1": "Math · 2반",
+        "dy": "화 / 목 / 토",
+        "tm": "09:00–11:00",
+        "tut": "Serena"
       }
     ],
     "gridTemplateColumns": ".5fr 1.6fr 1.2fr 1.2fr .8fr"
@@ -1101,16 +1286,23 @@ export const intensiveTimetableKo: ScheduleBand[] = [
       {
         "gr": "G8",
         "c1": "수학",
-        "dy": "월 / 금",
-        "tm": "14:00–16:00",
+        "dy": "화 / 목 / 토",
+        "tm": "11:15–13:15",
         "tut": "Serena"
       },
       {
-        "gr": "G5",
-        "c1": "Pre-Algebra",
-        "dy": "화 / 토",
-        "tm": "14:00–16:00 또는 09:00–11:00",
-        "tut": "Serena"
+        "gr": "G7",
+        "c1": "수학",
+        "dy": "화 / 목 / 토",
+        "tm": "14:00–16:00",
+        "tut": "Nidhi"
+      },
+      {
+        "gr": "G6",
+        "c1": "수학",
+        "dy": "화 / 목 / 토",
+        "tm": "16:15–18:15",
+        "tut": "Nidhi"
       }
     ],
     "gridTemplateColumns": ".5fr 1.6fr 1.2fr 1.2fr .8fr"

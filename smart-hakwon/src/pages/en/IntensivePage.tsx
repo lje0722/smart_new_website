@@ -20,7 +20,7 @@ export default function IntensivePage() {
         <div className="wrap">
           <div className="head">
             <span className="eyebrow">Schedule</span>
-            <h2>2027 Intensive Class timetable</h2>
+            <h2>2026 Winter Intensive Class timetable</h2>
           </div>
           <GradeTabs ariaLabel="Grade band" bands={intensiveTimetableEn} />
           <div className="notes">

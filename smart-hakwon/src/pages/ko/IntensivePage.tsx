@@ -20,7 +20,7 @@ export default function IntensivePage() {
         <div className="wrap">
           <div className="head">
             <span className="eyebrow">시간표</span>
-            <h2>2027 방학 특강 시간표</h2>
+            <h2>2026 겨울방학 특강 시간표</h2>
           </div>
           <GradeTabs ariaLabel="학년 선택" bands={intensiveTimetableKo} />
           <div className="notes">
