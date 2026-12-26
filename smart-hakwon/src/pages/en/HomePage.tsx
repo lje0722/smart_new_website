@@ -98,8 +98,8 @@ export default function HomePage() {
             <h2>Study habits, built between lessons</h2>
             <h3>Study room</h3>
             <p>Our students can come in to study before or after class, or on days without a lesson.</p>
-            <h3>Zoom Dok: one hour, every day</h3>
-            <p>Students and tutors join the same Zoom room for an hour of self-study. Each student sets their own goal for the day, then works on it until the hour is up.</p>
+            <h3>Zoom Dok: Online Study Room</h3>
+            <p>We provide a supportive study environment for students at home. They set their own goals, study alongside their peers, and can ask tutors for help during each session.</p>
           </div>
         </div>
       </section>
