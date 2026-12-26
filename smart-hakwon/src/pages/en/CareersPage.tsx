@@ -24,11 +24,11 @@ export default function CareersPage() {
             <dl className="facts-row">
               <div>
                 <dt>Subject</dt>
-                <dd>Math — IB AA HL/SL, IGCSE Additional &amp; Extended, Primary–G8</dd>
+                <dd>Math — IB AA HL/SL, IGCSE Additional &amp; Extended, G5–G8</dd>
               </div>
               <div>
                 <dt>Type</dt>
-                <dd>[Part-time / Full-time]</dd>
+                <dd>Part-time / Full-time</dd>
               </div>
               <div>
                 <dt>Location</dt>
@@ -124,7 +124,7 @@ export default function CareersPage() {
               <div className="checks">
                 <label>
                   <input type="checkbox" />
-                  {' '}Primary – G8
+                  {' '}G5–G8
                 </label>
                 <label>
                   <input type="checkbox" />

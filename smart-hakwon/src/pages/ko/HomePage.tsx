@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
-import { contact } from '../../content/site';
+import { ContactCta } from '../../components/ContactCta';
 import heroImg from '../../assets/about-classroom.webp';
 import studyRoomImg from '../../assets/study-room.webp';
 import zoomDokImg from '../../assets/zoom-dok.webp';
@@ -17,7 +17,7 @@ export default function HomePage() {
           <div className="hero-copy">
             <span className="pill">싱가포르 오차드 로드 · 2016년 설립</span>
             <h1>IB·IGCSE 수학, 커리큘럼을 정확히 아는 강사에게</h1>
-            <p className="ko" lang="ko">2017년부터 IB·IGCSE 수학 전문 — 국제학교 학생을 위한 정규반</p>
+            <p className="ko" lang="ko">국제학교 학생을 위한 IB·IGCSE 수학 정규반을 운영합니다.</p>
             <p className="lead">Grade 5부터 12까지, IGCSE Additional Math부터 IB Math AA HL까지. 정규반은 주 1회 120분 수업입니다.</p>
             <div className="actions"><Link className="btn btn-primary" to="/ko/timetable">시간표 보기</Link><Link className="btn btn-ghost" to="/ko/contact">상담 문의</Link></div>
           </div>
@@ -74,7 +74,7 @@ export default function HomePage() {
   <path d="M3 9.5h18M8 2.5v4M16 2.5v4" />
 </svg></div>
               <h3>학년·수준별 분반</h3>
-              <p>일부 학년은 A, B, C 단계로 나눠 수업합니다. IB 과정(G11–12)은 UWC, OFS 등 학교와 시험 시기에 따라 반을 나눕니다.</p>
+              <p>일부 학년은 A, B, C 단계로 나눠 수업합니다. 학년과 학교를 알려주시면 맞는 반을 안내해 드립니다.</p>
             </div>
             <div className="card">
               <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 19.5V6a2 2 0 0 1 2-2h13v14.5" /><path d="M6 19.5h13" /><path d="M4 19.5A2 2 0 0 0 6 21.5" /></svg></div>
@@ -85,7 +85,7 @@ export default function HomePage() {
             <div className="card">
               <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8" /><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9" /></svg></div>
               <h3>기말·최종 시험 대비</h3>
-              <p>단원별 문제와 정리 노트, 모의고사, 파이널 요약, 화요일 보충 튜토리얼까지 시험 전 집중 대비합니다.</p>
+              <p>단원별 문제와 정리 노트, 모의고사, 파이널 요약으로 시험을 준비합니다.</p>
             </div>
           </div>
         </div>
@@ -119,8 +119,7 @@ export default function HomePage() {
       <section className="section navy">
         <div className="wrap">
           <div className="head">
-            <span className="eyebrow">수강 후기</span>
-            <h2>목표를 이룬 학생들의 이야기</h2>
+            <h2>수강 후기</h2>
           </div>
           <div className="testi">
             <p className="quote">“스마트학원은 수학에 대한 애정을 키우고 넓힌 곳이자, 제 삶에 여러모로 영향을 준 곳이었습니다.”</p>
@@ -137,15 +136,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-      <section className="section tint">
-        <div className="wrap">
-          <div className="head solo">
-            <h2>상담 문의</h2>
-            <p>자녀의 학년과 학교를 알려주시면 알맞은 반을 안내해 드립니다.</p>
-            <div className="actions"><a className="btn btn-primary" href={contact.whatsappUrl}>WhatsApp</a><Link className="btn btn-ghost" to="/ko/contact">상담 문의 페이지</Link></div>
-          </div>
-        </div>
-      </section>
+      <ContactCta locale="ko" />
     </Layout>
   );
 }

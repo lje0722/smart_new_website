@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
+import { ContactCta } from '../../components/ContactCta';
 import sunnyPhoto from '../../assets/tutors/sunny.avif';
 import alexPhoto from '../../assets/tutors/alex.avif';
 import shreshtPhoto from '../../assets/tutors/shresht.avif';
@@ -88,6 +89,7 @@ export default function TutorsPage() {
           </div>
         </div>
       </section>
+      <ContactCta locale="ko" />
     </Layout>
   );
 }

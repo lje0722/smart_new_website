@@ -24,11 +24,11 @@ export default function CareersPage() {
             <dl className="facts-row">
               <div>
                 <dt>과목</dt>
-                <dd>수학 — IB AA HL/SL, IGCSE Additional·Extended, 초등–G8</dd>
+                <dd>수학 — IB AA HL/SL, IGCSE Additional·Extended, G5–G8</dd>
               </div>
               <div>
                 <dt>고용 형태</dt>
-                <dd>[파트타임 / 풀타임]</dd>
+                <dd>파트타임 / 풀타임</dd>
               </div>
               <div>
                 <dt>근무지</dt>
@@ -124,7 +124,7 @@ export default function CareersPage() {
               <div className="checks">
                 <label>
                   <input type="checkbox" />
-                  {' '}초등 – G8
+                  {' '}G5–G8
                 </label>
                 <label>
                   <input type="checkbox" />

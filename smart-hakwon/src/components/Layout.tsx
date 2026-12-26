@@ -1,6 +1,7 @@
 import { useEffect, type ReactNode } from 'react';
 import { SiteHeader } from './SiteHeader';
 import { SiteFooter } from './SiteFooter';
+import { FloatingContact } from './FloatingContact';
 import type { Locale, PageKey } from '../content/site';
 
 interface LayoutProps {
@@ -37,6 +38,7 @@ export function Layout({ locale, page, title, children }: LayoutProps) {
       <SiteHeader locale={locale} page={page} />
       <main>{children}</main>
       <SiteFooter locale={locale} />
+      <FloatingContact locale={locale} />
     </div>
   );
 }

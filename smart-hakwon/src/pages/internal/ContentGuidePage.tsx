@@ -42,9 +42,6 @@ export default function ContentGuidePage() {
           <span style={{ fontWeight: "700", color: "#3B4A63" }}>Instagram</span>
           <span className="c-url">https://www.instagram.com/smarthakwon_/</span>
           <span style={{ fontSize: "12.5px", fontWeight: "600", color: "#2E4F87" }}>Contact · 푸터 · 반영됨</span>
-          <span style={{ fontWeight: "700", color: "#3B4A63" }}>Naver 블로그</span>
-          <span className="c-url">https://blog.naver.com/smarthakwon</span>
-          <span style={{ fontSize: "12.5px", fontWeight: "600", color: "#2E4F87" }}>Contact · 푸터 · 반영됨</span>
           <span style={{ fontWeight: "700", color: "#3B4A63" }}>SEO 페이지 제목</span>
           <span>SMARTHAKWON | Singapore IB tuition | Academic center specialized in IB/IGCSE</span>
           <span style={{ fontSize: "12.5px", fontWeight: "600", color: "#2E4F87" }}>Wix › 페이지 SEO 설정</span>

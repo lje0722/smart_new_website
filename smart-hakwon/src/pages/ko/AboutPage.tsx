@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
+import { ContactCta } from '../../components/ContactCta';
 import aboutImg from '../../assets/about-classroom.webp';
 
 /**
@@ -72,6 +73,7 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+      <ContactCta locale="ko" />
     </Layout>
   );
 }

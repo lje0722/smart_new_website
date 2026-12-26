@@ -25,7 +25,6 @@ export function SiteFooter({ locale }: { locale: Locale }) {
         <div>
           <div style={{ display: 'flex', gap: 18, marginBottom: 10 }}>
             <a href={contact.instagram}>Instagram</a>
-            <a href={contact.naverBlog}>{t.naverBlog}</a>
             <span>{t.kakao}</span>
           </div>
           <span className="copy">{contact.copyright}</span>

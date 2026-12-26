@@ -29,6 +29,9 @@ export const tuitionFees: { grades: string; fee: string }[] = [
   { grades: 'G5–6', fee: 'S$95' },
 ];
 
+/** Class names left out on phones: empty ones and ones that only repeat the course name. */
+export const phoneHiddenClasses = ['—', 'G10 Advanced', 'G10 선행반'];
+
 /** Regroups grade bands into one tab per grade (G12, G11, …), in row order. */
 export function splitByGrade(bands: ScheduleBand[]): ScheduleBand[] {
   const byGrade = new Map<string, ScheduleBand>();

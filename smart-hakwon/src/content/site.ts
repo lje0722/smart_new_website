@@ -85,13 +85,14 @@ export const ui: Record<
     switchLabel: string;
     switchAria: string;
     homeAria: string;
-    naverBlog: string;
     kakao: string;
     formNotice: string;
     askTimetable: string;
     curriculum: string;
     kakaoButton: string;
-    kakaoPending: string;
+    ctaTitle: string;
+    ctaBody: string;
+    ctaPage: string;
   }
 > = {
   en: {
@@ -100,14 +101,15 @@ export const ui: Record<
     switchLabel: '한국어',
     switchAria: '한국어로 보기',
     homeAria: 'Smart Hakwon home',
-    naverBlog: 'Naver Blog',
     kakao: 'KakaoTalk: smarthakwon',
     formNotice:
       'Thank you! (Preview build: this form is not connected yet — please message us on KakaoTalk or WhatsApp.)',
     curriculum: 'Curriculum',
     askTimetable: 'Not sure which class fits? Ask us.',
     kakaoButton: 'KakaoTalk',
-    kakaoPending: 'KakaoTalk (soon)',
+    ctaTitle: 'Contact Us',
+    ctaBody: "Tell us your child's grade and school, and we will recommend a suitable class.",
+    ctaPage: 'Contact Page',
   },
   ko: {
     cta: '상담 신청',
@@ -115,14 +117,15 @@ export const ui: Record<
     switchLabel: 'English',
     switchAria: 'View in English',
     homeAria: 'Smart Hakwon home',
-    naverBlog: '네이버 블로그',
     kakao: '카카오톡: smarthakwon',
     formNotice:
       '감사합니다! (미리보기 버전: 아직 폼이 연결되지 않았습니다 — 카카오톡 또는 WhatsApp으로 문의해 주세요.)',
     curriculum: '커리큘럼',
     askTimetable: '우리 아이에게 맞는 반이 궁금하신가요?',
     kakaoButton: '카카오톡',
-    kakaoPending: '카카오톡 (준비 중)',
+    ctaTitle: '상담 문의',
+    ctaBody: '자녀의 학년과 학교를 알려주시면 알맞은 반을 안내해 드립니다.',
+    ctaPage: '상담 문의 페이지',
   },
 };
 
@@ -134,10 +137,15 @@ export const contact = {
   whatsappUrl: 'https://wa.me/6583821389',
   /** KakaoTalk channel link. Leave empty until the academy provides it. */
   kakaoUrl: '',
+  /** ID shown in the KakaoTalk window, for "Add Friends". */
+  kakaoId: 'smarthakwon',
+  /** QR image for that window (wide screens only), e.g. '/kakao-qr.png' with the file in public/. Hidden while empty. */
+  kakaoQr: '',
+  /** The src address of the Google Maps "Embed a map" code, shown on the Contact page. Hidden while empty. */
+  mapEmbedUrl: 'https://maps.google.com/maps?q=Smart+hakwon+Academic+Centre&ll=1.305512,103.8300944&z=17&output=embed',
   /** Opening hours, e.g. 'Mon–Fri 14:00–21:30'. Hidden on the site while empty. */
   hours: { en: '', ko: '' },
   email: 'enquiry@smarthakwon.com',
   instagram: 'https://www.instagram.com/smarthakwon_/',
-  naverBlog: 'https://blog.naver.com/smarthakwon',
   copyright: '© 2026 Smart Hakwon Academic Centre. All rights reserved.',
 };

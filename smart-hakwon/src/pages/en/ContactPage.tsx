@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
-import { contact } from '../../content/site';
+import { contact, ui } from '../../content/site';
+import { KakaoButton } from '../../components/KakaoButton';
 import { DemoForm } from '../../components/DemoForm';
 
 /**
@@ -19,7 +20,7 @@ export default function ContactPage() {
         <div className="wrap split">
           <div className="info">
             <span className="eyebrow">Contact</span>
-            <h2>Let's talk about your child's next step</h2>
+            <h2>Contact details and how to find us</h2>
             <p lang="ko" style={{ margin: 0, color: "#3B4A63" }}>KakaoTalk is the fastest way to reach us. KakaoTalk ID{' '}<b style={{ color: "var(--navy)" }}>smarthakwon</b></p>
             <a className="row" href={"https://www.google.com/maps/search/?api=1&query=545+Orchard+Road+%2308-10+Far+East+Shopping+Centre+Singapore+238882"}><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
   <path d="M12 21s7-6.5 7-11.5A7 7 0 0 0 5 9.5C5 14.5 12 21 12 21Z" />
@@ -27,7 +28,8 @@ export default function ContactPage() {
 </svg><span>545 Orchard Road, #08-10,<br />Far East Shopping Centre, Singapore 238882<br /><b className="link">Open in Google Maps →</b></span></a>
             <a className="row" href="tel:+6583821389"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v4a2 2 0 0 1-2 2C9.5 21 3 14.5 3 6a2 2 0 0 1 2-2Z" /></svg><span>+65 8382 1389{' '}<span style={{ color: "var(--muted)" }}>(Call · WhatsApp)</span></span></a>
             <a className="row" href="mailto:enquiry@smarthakwon.com"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 6h16v12H4V6Z" /><path d="M4 7l8 6 8-6" /></svg><span>enquiry@smarthakwon.com</span></a>
-            <div className="chips"><a className="btn btn-primary btn-sm" href="https://wa.me/6583821389">WhatsApp</a><a className="btn btn-ghost btn-sm" href="https://www.instagram.com/smarthakwon_/">Instagram</a><a className="btn btn-ghost btn-sm" href="https://blog.naver.com/smarthakwon">Naver Blog</a></div>
+            <div className="chips"><a className="btn btn-primary btn-sm" href={contact.whatsappUrl} data-cta="whatsapp-contact-page">WhatsApp</a><KakaoButton locale="en" className="btn btn-ghost btn-sm" cta="kakao-contact-page">{ui['en'].kakaoButton}</KakaoButton></div>
+            {contact.mapEmbedUrl && <iframe className="map" src={contact.mapEmbedUrl} title="Map to Smart Hakwon" loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />}
             <p className="visit"><b style={{ color: "var(--navy)" }}>Getting here</b><br />Nearest MRT: Orchard (NS22 / TE14). We are on level 8 of Far East Shopping Centre, unit #08-10. Please note this is not Far East Plaza on Scotts Road.</p>
             {contact.hours.en && <p className="visit"><b style={{ color: "var(--navy)" }}>Opening hours</b><br />{contact.hours.en}</p>}
           </div>

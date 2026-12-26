@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
+import { ContactCta } from '../../components/ContactCta';
 import { GradeTabs } from '../../components/GradeTabs';
 import { intensiveTimetableEn } from '../../content/timetables';
 
@@ -19,8 +20,7 @@ export default function IntensivePage() {
         <div className="wrap">
           <div className="head">
             <span className="eyebrow">Schedule</span>
-            <h2>[2027] Intensive Class timetable</h2>
-            <p>Shown: 2026 schedule for reference — update before opening registration.</p>
+            <h2>2027 Intensive Class timetable</h2>
           </div>
           <GradeTabs ariaLabel="Grade band" bands={intensiveTimetableEn} />
           <div className="notes">
@@ -28,6 +28,7 @@ export default function IntensivePage() {
           </div>
         </div>
       </section>
+      <ContactCta locale="en" />
     </Layout>
   );
 }

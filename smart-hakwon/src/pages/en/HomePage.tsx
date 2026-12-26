@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
-import { contact } from '../../content/site';
+import { ContactCta } from '../../components/ContactCta';
 import heroImg from '../../assets/about-classroom.webp';
 import studyRoomImg from '../../assets/study-room.webp';
 import zoomDokImg from '../../assets/zoom-dok.webp';
@@ -17,7 +17,7 @@ export default function HomePage() {
           <div className="hero-copy">
             <span className="pill">ORCHARD ROAD, SINGAPORE · SINCE 2016</span>
             <h1>IB &amp; IGCSE Math, taught by people who know the syllabus</h1>
-            <p className="ko" lang="ko">IB/IGCSE Math specialists since 2017 — regular classes for international-school students</p>
+            <p className="ko" lang="ko">Regular IB and IGCSE Math classes for international school students.</p>
             <p className="lead">From Grade 5 to 12, from IGCSE Additional Math to IB Math AA HL. Regular classes meet once a week for 120 minutes.</p>
             <div className="actions"><Link className="btn btn-primary" to="/timetable">View Timetable</Link><Link className="btn btn-ghost" to="/contact">Contact Us</Link></div>
           </div>
@@ -74,7 +74,7 @@ export default function HomePage() {
   <path d="M3 9.5h18M8 2.5v4M16 2.5v4" />
 </svg></div>
               <h3>Classes by grade and level</h3>
-              <p>Some grades are split into levels such as A, B and C. In the IB years (G11–12), classes are also arranged by school, such as UWC and OFS, and by exam session.</p>
+              <p>Some grades are split into levels such as A, B and C. Tell us your child's grade and school, and we will suggest a class.</p>
             </div>
             <div className="card">
               <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 19.5V6a2 2 0 0 1 2-2h13v14.5" /><path d="M6 19.5h13" /><path d="M4 19.5A2 2 0 0 0 6 21.5" /></svg></div>
@@ -85,7 +85,7 @@ export default function HomePage() {
             <div className="card">
               <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8" /><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9" /></svg></div>
               <h3>Final exam preparation</h3>
-              <p>Unit-specific questions, curated notes, mock exams, final summaries and Tuesday tutorials before finals.</p>
+              <p>Unit-specific questions, curated notes, mock exams and final summaries to prepare for exams.</p>
             </div>
           </div>
         </div>
@@ -119,8 +119,7 @@ export default function HomePage() {
       <section className="section navy">
         <div className="wrap">
           <div className="head">
-            <span className="eyebrow">Testimonials</span>
-            <h2>Listen to the stories of students who achieved their goals</h2>
+            <h2>Student Review</h2>
           </div>
           <div className="testi">
             <p className="quote">“Smart Hakwon was a place where I nurtured and expanded my love for math, and had influenced my life in many ways.”</p>
@@ -136,15 +135,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-      <section className="section tint">
-        <div className="wrap">
-          <div className="head solo">
-            <h2>Contact Us</h2>
-            <p>Tell us your child's grade and school, and we will recommend a suitable class.</p>
-            <div className="actions"><a className="btn btn-primary" href={contact.whatsappUrl}>WhatsApp</a><Link className="btn btn-ghost" to="/contact">Contact Page</Link></div>
-          </div>
-        </div>
-      </section>
+      <ContactCta locale="en" />
     </Layout>
   );
 }

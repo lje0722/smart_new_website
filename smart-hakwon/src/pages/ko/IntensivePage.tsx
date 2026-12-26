@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
+import { ContactCta } from '../../components/ContactCta';
 import { GradeTabs } from '../../components/GradeTabs';
 import { intensiveTimetableKo } from '../../content/timetables';
 
@@ -19,8 +20,7 @@ export default function IntensivePage() {
         <div className="wrap">
           <div className="head">
             <span className="eyebrow">시간표</span>
-            <h2>[2027] 방학 특강 시간표</h2>
-            <p>참고용 2026년 시간표입니다 — 등록 시작 전 업데이트 예정.</p>
+            <h2>2027 방학 특강 시간표</h2>
           </div>
           <GradeTabs ariaLabel="학년 선택" bands={intensiveTimetableKo} />
           <div className="notes">
@@ -28,6 +28,7 @@ export default function IntensivePage() {
           </div>
         </div>
       </section>
+      <ContactCta locale="ko" />
     </Layout>
   );
 }

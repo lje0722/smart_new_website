@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
+import { ContactCta } from '../../components/ContactCta';
 import aboutImg from '../../assets/about-classroom.webp';
 
 /**
@@ -49,7 +50,7 @@ export default function AboutPage() {
         <div className="wrap">
           <div className="head">
             <span className="eyebrow">What sets us apart</span>
-            <h2>Why SMARTHAKWON?</h2>
+            <h2>Why Smart Hakwon?</h2>
           </div>
           <div className="grid g2">
             <div className="why-card">
@@ -72,6 +73,7 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+      <ContactCta locale="en" />
     </Layout>
   );
 }

@@ -1,4 +1,4 @@
-import type { ScheduleBand } from '../content/timetables';
+import { phoneHiddenClasses, type ScheduleBand } from '../content/timetables';
 
 interface ScheduleTableProps {
   band: ScheduleBand;
@@ -25,7 +25,7 @@ export function ScheduleTable({ band, id, labelledBy }: ScheduleTableProps) {
       {band.rows.map((row, r) => (
         <div className="tr" role="row" style={rowStyle} key={r}>
           {band.columns.map((col) => (
-            <span className={col.key} key={col.key}>
+            <span className={col.key === 'cl' && phoneHiddenClasses.includes(row.cl) ? 'cl hide-phone' : col.key} key={col.key}>
               {row[col.key]}
             </span>
           ))}
