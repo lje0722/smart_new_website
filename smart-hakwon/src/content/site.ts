@@ -140,6 +140,8 @@ export const contact = {
   whatsappUrl: 'https://wa.me/6583821389',
   /** KakaoTalk channel link. Leave empty until the academy provides it. */
   kakaoUrl: '',
+  /** Opening hours, e.g. 'Mon–Fri 14:00–21:30'. Hidden on the site while empty. */
+  hours: { en: '', ko: '' },
   email: 'enquiry@smarthakwon.com',
   instagram: 'https://www.instagram.com/smarthakwon_/',
   naverBlog: 'https://blog.naver.com/smarthakwon',

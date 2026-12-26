@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
-import aboutImg from '../../assets/about-classroom.jpg';
+import aboutImg from '../../assets/hero-student-worksheet.jpg';
 
 /**
  * About — Smart Hakwon
@@ -31,7 +31,7 @@ export default function AboutPage() {
             <div><b>Grade 6–12</b><span>International-school students</span></div>
             <div><b>Orchard Road</b><span>Far East Shopping Centre</span></div>
           </div>
-          <img className="about-photo" src={aboutImg} alt="A Smart Hakwon tutor teaching a small group of students in a classroom" width="2541" height="1000" />
+          <img className="about-photo" src={aboutImg} alt="A student working through a graph worksheet" width="1343" height="1264" />
         </div>
       </section>
       <section className="section tint">

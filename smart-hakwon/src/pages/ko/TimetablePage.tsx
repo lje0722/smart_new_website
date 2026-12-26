@@ -21,6 +21,8 @@ export default function TimetablePage() {
           <CurriculumTimetable locale="ko" bands={timetableTimetableKo} />
           <TimetableActions locale="ko" />
           <div className="notes">
+            <div className="note"><b>S, A, B, C반은 무엇인가요?</b>같은 학년 안에서 나눈 단계별 반입니다. 어느 반이 맞을지 모르시면 자녀의 학년과 학교를 알려주세요. 맞는 반을 안내해 드립니다.</div>
+            <div className="note" id="fees"><b>수강료</b>과정에 따라 다르며, 수업은 1회 2시간입니다. 자녀의 학년을 알려주시면 정확한 수강료를 안내해 드립니다.</div>
             <div className="note"><b>"Nov"반이란?</b>11월에 IB 시험을 보는 학생(ACSI, SJII, HCIS 등 1월 학기 시작 학교)을 위한 반입니다.</div>
             <div className="note"><b>등록 방법</b>카카오톡(smarthakwon) 또는 WhatsApp(+65 8382 1389)으로 문의해 주세요. 각 반은 최소 인원이 모이면 개강합니다.</div>
           </div>

@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
-import aboutImg from '../../assets/about-classroom.jpg';
+import aboutImg from '../../assets/hero-student-worksheet.jpg';
 
 /**
  * 학원 소개 — Smart Hakwon
@@ -31,7 +31,7 @@ export default function AboutPage() {
             <div><b>Grade 6–12</b><span>국제학교 재학생 대상</span></div>
             <div><b>오차드 로드</b><span>Far East Shopping Centre</span></div>
           </div>
-          <img className="about-photo" src={aboutImg} alt="스마트학원 강사가 소규모 반 학생들을 지도하는 모습" width="2541" height="1000" />
+          <img className="about-photo" src={aboutImg} alt="그래프 문제를 풀고 있는 학생" width="1343" height="1264" />
         </div>
       </section>
       <section className="section tint">

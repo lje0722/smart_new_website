@@ -21,6 +21,8 @@ export default function TimetablePage() {
           <CurriculumTimetable locale="en" bands={timetableTimetableEn} />
           <TimetableActions locale="en" />
           <div className="notes">
+            <div className="note"><b>What do S, A, B and C mean?</b>They are class levels within a grade. Not sure which one fits? Tell us your child's grade and school and we will suggest a class.</div>
+            <div className="note" id="fees"><b>Fees</b>Fees depend on the course. Each lesson is 2 hours. Message us with your child's grade for the exact fee.</div>
             <div className="note"><b>What are "Nov" classes?</b>For students taking the IB in the November session — January-intake schools such as ACSI, SJII and HCIS.</div>
             <div className="note"><b>How to register</b>Message us on KakaoTalk (smarthakwon) or WhatsApp (+65 8382 1389). Each class opens once it reaches the minimum number of students.</div>
           </div>

@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
-import heroImg from '../../assets/hero-student-worksheet.jpg';
+import heroImg from '../../assets/about-classroom.jpg';
 
 /**
  * 홈 — Smart Hakwon
@@ -14,24 +14,30 @@ export default function HomePage() {
           <div className="hero-copy">
             <span className="pill">싱가포르 오차드 로드 · 2016년 설립</span>
             <h1>IB·IGCSE 수학, 커리큘럼을 정확히 아는 강사에게</h1>
-            <p className="ko" lang="ko">2017년부터 IB·IGCSE 수학 전문 — 국제학교 학생을 위한 소규모 정규반</p>
-            <p className="lead">초등부터 Grade 12까지, IGCSE Additional Math부터 IB Math AA HL까지 소규모 수학 수업을 Far East Shopping Centre에서 진행합니다.</p>
+            <p className="ko" lang="ko">2017년부터 IB·IGCSE 수학 전문 — 국제학교 학생을 위한 정규반</p>
+            <p className="lead">초등부터 Grade 12까지, IGCSE Additional Math부터 IB Math AA HL까지. 7명 소규모 반부터 최대 15명 반까지 운영하고, 재원생이 필요할 때 쓰는 자습실이 있습니다.</p>
             <div className="actions"><Link className="btn btn-primary" to="/ko/timetable">시간표 보기</Link><Link className="btn btn-ghost" to="/ko/contact">상담 문의</Link></div>
           </div>
-          <img className="photo hero-img" src={heroImg} alt="A student working through a graph transformations worksheet with a pencil" width="1343" height="1264" />
+          <img className="photo hero-img" src={heroImg} alt="스마트학원 강사가 화이트보드 앞에서 수업하는 모습" width="2541" height="1000" />
         </div>
       </section>
+      <div className="trust">
+        <div><b>2016년부터</b><span>오차드 로드에서</span></div>
+        <div><b>강사 5명</b><span>학력과 경력 공개</span></div>
+        <div><b>한 반 7–15명</b><span>과정별로 다름</span></div>
+        <div><b>자습실</b><span>재원생 이용</span></div>
+      </div>
       <section className="section">
         <div className="wrap">
           <div className="head">
             <span className="eyebrow">스마트학원을 선택하는 이유</span>
-            <h2>IB·IGCSE 학부모님이 찾는 모든 것을 한곳에서</h2>
+            <h2>스마트학원에서는 이렇게 배웁니다</h2>
           </div>
           <div className="grid g4">
             <div className="card">
               <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5Z" /><path d="M6 10.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5" /></svg></div>
-              <h3>IB·IGCSE 전문</h3>
-              <p>2017년부터 IB·IGCSE 수학에 집중해 왔습니다. 실제 시험 범위와 평가 방식에 맞춰 수업합니다.</p>
+              <h3>학년별 단계 수업</h3>
+              <p>같은 학년도 S, A, B, C 단계로 반을 나눠 학생에게 맞는 속도로 배웁니다.</p>
             </div>
             <div className="card">
               <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -43,13 +49,14 @@ export default function HomePage() {
             </div>
             <div className="card">
               <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 19.5V6a2 2 0 0 1 2-2h13v14.5" /><path d="M6 19.5h13" /><path d="M4 19.5A2 2 0 0 0 6 21.5" /></svg></div>
-              <h3>명문대 출신 강사진</h3>
-              <p>Imperial College London, Oxford, Columbia, NUS 출신. 모든 강사의 경력을 공개합니다.</p>
+              <h3>누가 가르치는지 공개합니다</h3>
+              <p>Imperial College London, Oxford, Columbia, NUS 출신 강사진입니다. 강사별 학력과 경력을 확인하세요.</p>
+              <Link className="link" to="/ko/tutors">강사진 보기 →</Link>
             </div>
             <div className="card">
-              <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8" /><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9" /></svg></div>
-              <h3>기말·최종 시험 대비</h3>
-              <p>단원별 문제와 정리 노트, 모의고사, 파이널 요약, 화요일 보충 튜토리얼까지 시험 전 집중 대비합니다.</p>
+              <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></div>
+              <h3>언제든 쓰는 자습실</h3>
+              <p>수업 전후는 물론 수업이 없는 날에도 재원생이 와서 공부할 수 있습니다.</p>
             </div>
           </div>
         </div>
@@ -57,33 +64,31 @@ export default function HomePage() {
       <section className="section tint">
         <div className="wrap">
           <div className="head">
-            <span className="eyebrow">바로가기</span>
-            <h2>어떤 정보를 찾으세요?</h2>
+            <span className="eyebrow">과정</span>
+            <h2>우리 아이는 어떤 과정일까요?</h2>
           </div>
-          <div className="grid g4"><Link className="card gate" to="/ko/timetable">
-  <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-  <rect x="3" y="4.5" width="18" height="16" rx="2" />
-  <path d="M3 9.5h18M8 2.5v4M16 2.5v4" />
-</svg></div>
-  <h3>시간표</h3>
-  <p>학년별로 모든 반의 요일·시간·담당 강사를 확인하세요.</p>
-  <span className="link">시간표 보기 →</span>
-</Link><Link className="card gate" to="/ko/tutors">
-  <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 19.5V6a2 2 0 0 1 2-2h13v14.5" /><path d="M6 19.5h13" /><path d="M4 19.5A2 2 0 0 0 6 21.5" /></svg></div>
-  <h3>강사진</h3>
-  <p>강사별 학력, 담당 커리큘럼, 강의 경력을 확인하세요.</p>
-  <span className="link">강사진 보기 →</span>
-</Link><Link className="card gate" to="/ko/intensive">
-  <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5Z" /><path d="M6 10.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5" /></svg></div>
-  <h3>방학 특강</h3>
-  <p>Grade 5–12 대상 방학 기간 수학 집중 프로그램 (온라인·학원 수업).</p>
-  <span className="link">방학 특강 보기 →</span>
-</Link><Link className="card gate" to="/ko/contact">
-  <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 4h16v11H8l-4 4V4Z" /></svg></div>
-  <h3>상담 문의</h3>
-  <p>반 배정·수업 문의는 카카오톡, WhatsApp, 문의 양식으로 남겨주세요.</p>
-  <span className="link">문의하기 →</span>
-</Link></div>
+          <div className="grid g4">
+            <Link className="card gate" to="/ko/timetable">
+              <h3>초등 – G8</h3>
+              <p>IGCSE를 준비하는 수학과 Pre-Algebra 과정입니다.</p>
+              <span className="link">수업 시간 보기 →</span>
+            </Link>
+            <Link className="card gate" to="/ko/timetable">
+              <h3>G9–10 · IGCSE</h3>
+              <p>Additional Math와 Extended Math를 단계별 반으로 배웁니다. IB Math AA HL 선행반도 있습니다.</p>
+              <span className="link">수업 시간 보기 →</span>
+            </Link>
+            <Link className="card gate" to="/ko/timetable">
+              <h3>G11–12 · IB</h3>
+              <p>Math AA HL과 SL 과정입니다. 학교와 시험 시기(UWC, OFS, 11월)별로 반을 나눕니다.</p>
+              <span className="link">수업 시간 보기 →</span>
+            </Link>
+            <Link className="card gate" to="/ko/intensive">
+              <h3>방학 특강</h3>
+              <p>Grade 5–12 대상 방학 집중 과정입니다.</p>
+              <span className="link">방학 특강 보기 →</span>
+            </Link>
+          </div>
         </div>
       </section>
       <section className="section navy">

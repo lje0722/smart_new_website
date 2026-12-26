@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
-import heroImg from '../../assets/hero-student-worksheet.jpg';
+import heroImg from '../../assets/about-classroom.jpg';
 
 /**
  * Home — Smart Hakwon
@@ -14,24 +14,30 @@ export default function HomePage() {
           <div className="hero-copy">
             <span className="pill">ORCHARD ROAD, SINGAPORE · SINCE 2016</span>
             <h1>IB &amp; IGCSE Math, taught by people who know the syllabus</h1>
-            <p className="ko" lang="ko">IB/IGCSE Math specialists since 2017 — small regular classes for international-school students</p>
-            <p className="lead">Small-group Math classes for international-school students from Primary to Grade 12 — from IGCSE Additional Math to IB Math AA HL — at Far East Shopping Centre.</p>
+            <p className="ko" lang="ko">IB/IGCSE Math specialists since 2017 — regular classes for international-school students</p>
+            <p className="lead">From Primary to Grade 12, from IGCSE Additional Math to IB Math AA HL. Small classes of 7, larger classes of up to 15, and a study room our students can use whenever they need it.</p>
             <div className="actions"><Link className="btn btn-primary" to="/timetable">View Timetable</Link><Link className="btn btn-ghost" to="/contact">Contact Us</Link></div>
           </div>
-          <img className="photo hero-img" src={heroImg} alt="A student working through a graph transformations worksheet with a pencil" width="1343" height="1264" />
+          <img className="photo hero-img" src={heroImg} alt="A Smart Hakwon tutor teaching a class at the whiteboard" width="2541" height="1000" />
         </div>
       </section>
+      <div className="trust">
+        <div><b>Since 2016</b><span>On Orchard Road</span></div>
+        <div><b>5 tutors</b><span>Every background published</span></div>
+        <div><b>7–15 students</b><span>Per class, by course</span></div>
+        <div><b>Study room</b><span>Open to our students</span></div>
+      </div>
       <section className="section">
         <div className="wrap">
           <div className="head">
             <span className="eyebrow">Why Smart Hakwon</span>
-            <h2>Everything IB &amp; IGCSE families ask for, in one place</h2>
+            <h2>What you get at Smart Hakwon</h2>
           </div>
           <div className="grid g4">
             <div className="card">
               <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5Z" /><path d="M6 10.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5" /></svg></div>
-              <h3>IB &amp; IGCSE specialists</h3>
-              <p>Focused on IB and IGCSE Math since 2017 — lessons follow the actual syllabus and assessment style.</p>
+              <h3>Classes by level</h3>
+              <p>Within a grade, classes run at different levels (S, A, B, C), so students learn at a pace that fits them.</p>
             </div>
             <div className="card">
               <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -43,13 +49,14 @@ export default function HomePage() {
             </div>
             <div className="card">
               <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 19.5V6a2 2 0 0 1 2-2h13v14.5" /><path d="M6 19.5h13" /><path d="M4 19.5A2 2 0 0 0 6 21.5" /></svg></div>
-              <h3>Tutors from top universities</h3>
-              <p>Imperial College London, Oxford, Columbia and NUS — every tutor's background is published.</p>
+              <h3>Know who teaches</h3>
+              <p>Our tutors studied at Imperial College London, Oxford, Columbia and NUS. See each tutor's degrees and experience.</p>
+              <Link className="link" to="/tutors">Meet the tutors →</Link>
             </div>
             <div className="card">
-              <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8" /><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9" /></svg></div>
-              <h3>Final exam preparation</h3>
-              <p>Unit-specific questions, curated notes, mock exams, final summaries and Tuesday tutorials before finals.</p>
+              <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></div>
+              <h3>A study room of our own</h3>
+              <p>Students can come in to study before or after class, or on days without a lesson.</p>
             </div>
           </div>
         </div>
@@ -57,33 +64,31 @@ export default function HomePage() {
       <section className="section tint">
         <div className="wrap">
           <div className="head">
-            <span className="eyebrow">Explore</span>
-            <h2>Where would you like to start?</h2>
+            <span className="eyebrow">Courses</span>
+            <h2>Which course fits your child?</h2>
           </div>
-          <div className="grid g4"><Link className="card gate" to="/timetable">
-  <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-  <rect x="3" y="4.5" width="18" height="16" rx="2" />
-  <path d="M3 9.5h18M8 2.5v4M16 2.5v4" />
-</svg></div>
-  <h3>Timetable</h3>
-  <p>Find your grade band and see every class, day, time and tutor.</p>
-  <span className="link">View timetable →</span>
-</Link><Link className="card gate" to="/tutors">
-  <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 19.5V6a2 2 0 0 1 2-2h13v14.5" /><path d="M6 19.5h13" /><path d="M4 19.5A2 2 0 0 0 6 21.5" /></svg></div>
-  <h3>Tutors</h3>
-  <p>See each tutor's degrees, curricula and teaching experience.</p>
-  <span className="link">Meet the tutors →</span>
-</Link><Link className="card gate" to="/intensive">
-  <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5Z" /><path d="M6 10.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5" /></svg></div>
-  <h3>Intensive Class</h3>
-  <p>Focused math courses for Grade 5–12 during the school holidays, online and in-centre.</p>
-  <span className="link">See intensive class →</span>
-</Link><Link className="card gate" to="/contact">
-  <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 4h16v11H8l-4 4V4Z" /></svg></div>
-  <h3>Contact</h3>
-  <p>Ask about placement or classes — KakaoTalk, WhatsApp or the enquiry form.</p>
-  <span className="link">Get in touch →</span>
-</Link></div>
+          <div className="grid g4">
+            <Link className="card gate" to="/timetable">
+              <h3>Primary – G8</h3>
+              <p>Math and Pre-Algebra that prepare students for IGCSE.</p>
+              <span className="link">See class times →</span>
+            </Link>
+            <Link className="card gate" to="/timetable">
+              <h3>G9–10 · IGCSE</h3>
+              <p>Additional Math and Extended Math, with classes by level. An advanced class starts IB Math AA HL early.</p>
+              <span className="link">See class times →</span>
+            </Link>
+            <Link className="card gate" to="/timetable">
+              <h3>G11–12 · IB</h3>
+              <p>Math AA HL and SL. Classes are split by school and exam session (UWC, OFS, November).</p>
+              <span className="link">See class times →</span>
+            </Link>
+            <Link className="card gate" to="/intensive">
+              <h3>Holiday intensive</h3>
+              <p>Focused courses for Grade 5–12 during the school holidays.</p>
+              <span className="link">See intensive class →</span>
+            </Link>
+          </div>
         </div>
       </section>
       <section className="section navy">

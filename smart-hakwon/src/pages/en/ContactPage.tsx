@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
+import { contact } from '../../content/site';
 import { DemoForm } from '../../components/DemoForm';
 
 /**
@@ -27,7 +28,8 @@ export default function ContactPage() {
             <a className="row" href="tel:+6583821389"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v4a2 2 0 0 1-2 2C9.5 21 3 14.5 3 6a2 2 0 0 1 2-2Z" /></svg><span>+65 8382 1389{' '}<span style={{ color: "var(--muted)" }}>(Call · WhatsApp)</span></span></a>
             <a className="row" href="mailto:enquiry@smarthakwon.com"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 6h16v12H4V6Z" /><path d="M4 7l8 6 8-6" /></svg><span>enquiry@smarthakwon.com</span></a>
             <div className="chips"><a className="btn btn-primary btn-sm" href="https://wa.me/6583821389">WhatsApp</a><a className="btn btn-ghost btn-sm" href="https://www.instagram.com/smarthakwon_/">Instagram</a><a className="btn btn-ghost btn-sm" href="https://blog.naver.com/smarthakwon">Naver Blog</a></div>
-            <div className="photo" style={{ aspectRatio: "16/9", marginTop: "8px" }}>[Wix Google Maps 요소 자리]</div>
+            <p className="visit"><b style={{ color: "var(--navy)" }}>Getting here</b><br />Nearest MRT: Orchard (NS22 / TE14). We are on level 8 of Far East Shopping Centre, unit #08-10. Please note this is not Far East Plaza on Scotts Road.</p>
+            {contact.hours.en && <p className="visit"><b style={{ color: "var(--navy)" }}>Opening hours</b><br />{contact.hours.en}</p>}
           </div>
           <DemoForm name="contact" locale="en" className="f">
             <div className="fr">
