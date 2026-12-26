@@ -8,6 +8,8 @@ interface GradeTabsProps {
   bands: ScheduleBand[];
   /** Short labels (e.g. "G12"): several tabs share a row on phones. */
   compact?: boolean;
+  /** Band selected at first; the first band when missing or unknown. */
+  initialId?: string | null;
   /** Replaces the default single table for the selected band. */
   renderPanel?: (band: ScheduleBand, panelProps: { id: string; 'aria-labelledby': string }) => ReactNode;
 }
@@ -17,8 +19,8 @@ interface GradeTabsProps {
  * Buttons select which band's table is shown (same behaviour as the design's tabs).
  * Supports arrow-key navigation between tabs.
  */
-export function GradeTabs({ ariaLabel, bands, compact, renderPanel }: GradeTabsProps) {
-  const [active, setActive] = useState(bands[0]?.id ?? '');
+export function GradeTabs({ ariaLabel, bands, compact, initialId, renderPanel }: GradeTabsProps) {
+  const [active, setActive] = useState((bands.find((b) => b.id === initialId) ?? bands[0])?.id ?? '');
   const baseId = useId();
 
   const focusTab = (index: number) => {

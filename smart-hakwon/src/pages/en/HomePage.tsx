@@ -64,17 +64,17 @@ export default function HomePage() {
             <h2>Which course fits your child?</h2>
           </div>
           <div className="grid g4">
-            <Link className="card gate" to="/timetable">
+            <Link className="card gate" to="/timetable?course=lower">
               <h3>Primary – G8</h3>
               <p>Math and Pre-Algebra that prepare students for IGCSE.</p>
               <span className="link">See class times →</span>
             </Link>
-            <Link className="card gate" to="/timetable">
+            <Link className="card gate" to="/timetable?course=igcse">
               <h3>G9–10 · IGCSE</h3>
               <p>Additional Math and Extended Math, with classes by level. An advanced class starts IB Math AA HL early.</p>
               <span className="link">See class times →</span>
             </Link>
-            <Link className="card gate" to="/timetable">
+            <Link className="card gate" to="/timetable?course=ib">
               <h3>G11–12 · IB</h3>
               <p>Math AA HL and SL. Classes are split by school and exam session (UWC, OFS, November).</p>
               <span className="link">See class times →</span>

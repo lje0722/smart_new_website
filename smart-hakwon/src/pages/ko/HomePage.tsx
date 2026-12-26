@@ -64,17 +64,17 @@ export default function HomePage() {
             <h2>우리 아이는 어떤 과정일까요?</h2>
           </div>
           <div className="grid g4">
-            <Link className="card gate" to="/ko/timetable">
+            <Link className="card gate" to="/ko/timetable?course=lower">
               <h3>초등 – G8</h3>
               <p>IGCSE를 준비하는 수학과 Pre-Algebra 과정입니다.</p>
               <span className="link">수업 시간 보기 →</span>
             </Link>
-            <Link className="card gate" to="/ko/timetable">
+            <Link className="card gate" to="/ko/timetable?course=igcse">
               <h3>G9–10 · IGCSE</h3>
               <p>Additional Math와 Extended Math를 단계별 반으로 배웁니다. IB Math AA HL 선행반도 있습니다.</p>
               <span className="link">수업 시간 보기 →</span>
             </Link>
-            <Link className="card gate" to="/ko/timetable">
+            <Link className="card gate" to="/ko/timetable?course=ib">
               <h3>G11–12 · IB</h3>
               <p>Math AA HL과 SL 과정입니다. 학교와 시험 시기(UWC, OFS, 11월)별로 반을 나눕니다.</p>
               <span className="link">수업 시간 보기 →</span>

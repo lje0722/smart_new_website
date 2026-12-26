@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { GradeTabs } from './GradeTabs';
 import { ScheduleTable } from './ScheduleTable';
 import { ui, type Locale } from '../content/site';
@@ -12,14 +13,17 @@ interface CurriculumTimetableProps {
 /**
  * Timetable grouped by curriculum. Picking a curriculum lists all its classes
  * under one heading per grade; the grade buttons narrow the list to one grade.
+ * `?course=igcse` in the URL opens that curriculum first (used by the home page cards).
  */
 export function CurriculumTimetable({ locale, bands }: CurriculumTimetableProps) {
   const t = ui[locale];
+  const [params] = useSearchParams();
   return (
     <GradeTabs
       ariaLabel={t.curriculum}
       bands={bands}
       compact
+      initialId={params.get('course')}
       renderPanel={(band, panelProps) => (
         <div role="tabpanel" {...panelProps}>
           <GradeGroups key={band.id} band={band} allLabel={t.allGrades} ariaLabel={t.grade} />
