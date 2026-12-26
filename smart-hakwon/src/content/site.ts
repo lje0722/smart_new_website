@@ -90,8 +90,6 @@ export const ui: Record<
     formNotice: string;
     askTimetable: string;
     curriculum: string;
-    grade: string;
-    allGrades: string;
     kakaoButton: string;
     kakaoPending: string;
   }
@@ -107,8 +105,6 @@ export const ui: Record<
     formNotice:
       'Thank you! (Preview build: this form is not connected yet — please message us on KakaoTalk or WhatsApp.)',
     curriculum: 'Curriculum',
-    grade: 'Grade',
-    allGrades: 'All',
     askTimetable: 'Not sure which class fits? Ask us.',
     kakaoButton: 'KakaoTalk',
     kakaoPending: 'KakaoTalk (soon)',
@@ -124,8 +120,6 @@ export const ui: Record<
     formNotice:
       '감사합니다! (미리보기 버전: 아직 폼이 연결되지 않았습니다 — 카카오톡 또는 WhatsApp으로 문의해 주세요.)',
     curriculum: '커리큘럼',
-    grade: '학년',
-    allGrades: '전체',
     askTimetable: '우리 아이에게 맞는 반이 궁금하신가요?',
     kakaoButton: '카카오톡',
     kakaoPending: '카카오톡 (준비 중)',

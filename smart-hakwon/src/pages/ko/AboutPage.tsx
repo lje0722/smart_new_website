@@ -13,25 +13,24 @@ export default function AboutPage() {
         <div className="wrap">
           <Link className="crumb" to="/ko">홈 /{' '}<b>학원 소개</b></Link>
           <span className="eyebrow">스마트학원 소개</span>
-          <h1>학생들은 최고의 학원에서 교육받을 자격이 있습니다.</h1>
+          <h1>국제학교 학생을 위한 IB·IGCSE 수학 전문 학원</h1>
         </div>
       </section>
       <section className="section">
         <div className="wrap">
+          <img className="about-photo" src={aboutImg} alt="스마트학원 강사가 교실에서 학생들을 지도하는 모습" width="1999" height="786" />
           <div className="about-intro">
-            <p className="about-lead">2016년에 설립된 스마트학원은 싱가포르 국제학교에 다니는 Grade 6–12 학생들에게 IB·IGCSE 수학 수업을 제공합니다.</p>
+            <p className="about-lead">2016년에 설립된 스마트학원은 2017년부터 IB·IGCSE 수학을 전문으로 가르치고 있습니다.</p>
             <div className="about-body">
-              <p>2017년부터 IB·IGCSE 수학을 전문으로, 학생들이 글로벌 리더로 성장할 수 있도록 최고 수준의 교육을 제공하는 데 전념해 왔습니다.</p>
-              <p>최선의 수업을 통해 학생과 학부모님께 저희 교육 방식에 대한 확신을 드리고자 노력합니다.</p>
+              <p>Grade 5부터 12까지 학년과 수준에 맞게 반을 편성하며, IB 과정은 학교와 시험 시기에 따라 반을 나눕니다.</p>
             </div>
           </div>
           <div className="about-facts">
-            <div><b>2016</b><span>설립</span></div>
-            <div><b>2017</b><span>IB·IGCSE 전문화</span></div>
-            <div><b>Grade 6–12</b><span>국제학교 재학생 대상</span></div>
-            <div><b>오차드 로드</b><span>Far East Shopping Centre</span></div>
+            <div><b>원장 직강</b><span>Imperial College London 수학 전공, 강의 경력 15년 이상. 주요 IB·IGCSE 반 담당</span></div>
+            <div><b>30개 이상의 정규반</b><span>G5부터 G12까지, 학년과 과목에 맞게 선택</span></div>
+            <div><b>IB 학교별 맞춤 반</b><span>G11부터 UWC, OFS 등 학교별 진도에 맞춘 수업</span></div>
+            <div><b>수업 외 학습 지원</b><span>자습실과 온라인 자습실 Zoom Dok 운영</span></div>
           </div>
-          <img className="about-photo" src={aboutImg} alt="스마트학원 강사가 교실에서 학생들을 지도하는 모습" width="1999" height="786" />
         </div>
       </section>
       <section className="section tint">

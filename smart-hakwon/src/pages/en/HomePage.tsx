@@ -1,7 +1,9 @@
 import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
+import { contact } from '../../content/site';
 import heroImg from '../../assets/about-classroom.webp';
 import studyRoomImg from '../../assets/study-room.webp';
+import zoomDokImg from '../../assets/zoom-dok.webp';
 
 /**
  * Home — Smart Hakwon
@@ -16,7 +18,7 @@ export default function HomePage() {
             <span className="pill">ORCHARD ROAD, SINGAPORE · SINCE 2016</span>
             <h1>IB &amp; IGCSE Math, taught by people who know the syllabus</h1>
             <p className="ko" lang="ko">IB/IGCSE Math specialists since 2017 — regular classes for international-school students</p>
-            <p className="lead">From Primary to Grade 12, from IGCSE Additional Math to IB Math AA HL. Regular classes meet once a week for 120 minutes.</p>
+            <p className="lead">From Grade 5 to 12, from IGCSE Additional Math to IB Math AA HL. Regular classes meet once a week for 120 minutes.</p>
             <div className="actions"><Link className="btn btn-primary" to="/timetable">View Timetable</Link><Link className="btn btn-ghost" to="/contact">Contact Us</Link></div>
           </div>
           <img className="photo hero-img" src={heroImg} alt="A Smart Hakwon tutor teaching a class at the whiteboard" width="1999" height="786" />
@@ -25,47 +27,12 @@ export default function HomePage() {
       <section className="section">
         <div className="wrap">
           <div className="head">
-            <span className="eyebrow">Why Smart Hakwon</span>
-            <h2>What you get at Smart Hakwon</h2>
-          </div>
-          <div className="grid g4">
-            <div className="card">
-              <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5Z" /><path d="M6 10.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5" /></svg></div>
-              <h3>IB &amp; IGCSE specialists</h3>
-              <p>Focused on IB and IGCSE Math since 2017 — lessons follow the actual syllabus and assessment style.</p>
-            </div>
-            <div className="card">
-              <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-  <rect x="3" y="4.5" width="18" height="16" rx="2" />
-  <path d="M3 9.5h18M8 2.5v4M16 2.5v4" />
-</svg></div>
-              <h3>Classes by school &amp; exam session</h3>
-              <p>Separate groups for UWC, OFS and November-session schools, so pacing matches your child's school calendar. Some grades are also split into levels such as A, B and C.</p>
-            </div>
-            <div className="card">
-              <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 19.5V6a2 2 0 0 1 2-2h13v14.5" /><path d="M6 19.5h13" /><path d="M4 19.5A2 2 0 0 0 6 21.5" /></svg></div>
-              <h3>Know who teaches</h3>
-              <p>Our tutors studied at Imperial College London, Oxford, Columbia and NUS. See each tutor's degrees and experience.</p>
-              <Link className="link" to="/tutors">Meet the tutors →</Link>
-            </div>
-            <div className="card">
-              <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8" /><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9" /></svg></div>
-              <h3>Final exam preparation</h3>
-              <p>Unit-specific questions, curated notes, mock exams, final summaries and Tuesday tutorials before finals.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section className="section tint">
-        <div className="wrap">
-          <div className="head">
-            <span className="eyebrow">Courses</span>
-            <h2>Which course fits your child?</h2>
+            <h2>Courses by Grade</h2>
           </div>
           <div className="grid g4">
             <Link className="card gate" to="/timetable?course=lower">
               <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4L16.5 3.5Z" /><path d="M14 6l3 3" /></svg></div>
-              <h3>Primary – G8</h3>
+              <h3>G5–G8</h3>
               <p>Math and Pre-Algebra that prepare students for IGCSE.</p>
               <span className="link">See class times →</span>
             </Link>
@@ -90,16 +57,62 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      <section className="section tint">
+        <div className="wrap">
+          <div className="head">
+            <h2>Why Smart Hakwon</h2>
+          </div>
+          <div className="grid g4">
+            <div className="card">
+              <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5Z" /><path d="M6 10.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5" /></svg></div>
+              <h3>IB &amp; IGCSE specialists</h3>
+              <p>Focused on IB and IGCSE Math since 2017 — lessons follow the actual syllabus and assessment style.</p>
+            </div>
+            <div className="card">
+              <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+  <rect x="3" y="4.5" width="18" height="16" rx="2" />
+  <path d="M3 9.5h18M8 2.5v4M16 2.5v4" />
+</svg></div>
+              <h3>Classes by grade and level</h3>
+              <p>Some grades are split into levels such as A, B and C. In the IB years (G11–12), classes are also arranged by school, such as UWC and OFS, and by exam session.</p>
+            </div>
+            <div className="card">
+              <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 19.5V6a2 2 0 0 1 2-2h13v14.5" /><path d="M6 19.5h13" /><path d="M4 19.5A2 2 0 0 0 6 21.5" /></svg></div>
+              <h3>Tutors from top universities</h3>
+              <p>Our tutors studied at Imperial College London, Oxford, Columbia and NUS. See each tutor's degrees and experience.</p>
+              <Link className="link" to="/tutors">Meet the tutors →</Link>
+            </div>
+            <div className="card">
+              <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8" /><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9" /></svg></div>
+              <h3>Final exam preparation</h3>
+              <p>Unit-specific questions, curated notes, mock exams, final summaries and Tuesday tutorials before finals.</p>
+            </div>
+          </div>
+        </div>
+      </section>
       <section className="section">
-        <div className="wrap split study">
-          <img src={studyRoomImg} alt="The Smart Hakwon study room, with rows of desks facing a window" width="1672" height="941" loading="lazy" />
-          <div>
-            <span className="eyebrow">Beyond class</span>
-            <h2>Study habits, built between lessons</h2>
-            <h3>Study room</h3>
-            <p>Our students can come in to study before or after class, or on days without a lesson.</p>
-            <h3>Zoom Dok: Online Study Room</h3>
-            <p>We provide a supportive study environment for students at home. They set their own goals, study alongside their peers, and can ask tutors for help during each session.</p>
+        <div className="wrap">
+          <div className="head">
+            <h2>Support Beyond Class</h2>
+          </div>
+          <div className="grid g2">
+            <div className="card study-card">
+              <img src={studyRoomImg} alt="The Smart Hakwon study room, with rows of desks facing a window" width="1672" height="941" loading="lazy" />
+              <div className="body">
+                <h3>Study room</h3>
+                <p>Our students can come in to study before or after class, or on days without a lesson.</p>
+              </div>
+            </div>
+            <div className="card study-card">
+              <div className="ai-photo">
+                <img src={zoomDokImg} alt="A student writing math solutions at a desk during an online study session on a laptop" width="1536" height="1024" loading="lazy" />
+                <span className="ai-label">AI image</span>
+              </div>
+              <div className="body">
+                <h3>Zoom Dok: Online Study Room</h3>
+                <p>We provide a supportive study environment for students at home. They set their own goals, study alongside their peers, and can ask tutors for help during each session.</p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -120,6 +133,15 @@ export default function HomePage() {
                 <p>Ultimately, what makes Smart Hakwon a special place for me is Sunny’s care and attention to every student and their progress, where you truly feel encouraged and shameless in trying harder. He is a role model for all students, and also a friend who will always be there for you.</p>
               </div>
             </details>
+          </div>
+        </div>
+      </section>
+      <section className="section tint">
+        <div className="wrap">
+          <div className="head solo">
+            <h2>Contact Us</h2>
+            <p>Tell us your child's grade and school, and we will recommend a suitable class.</p>
+            <div className="actions"><a className="btn btn-primary" href={contact.whatsappUrl}>WhatsApp</a><Link className="btn btn-ghost" to="/contact">Contact Page</Link></div>
           </div>
         </div>
       </section>

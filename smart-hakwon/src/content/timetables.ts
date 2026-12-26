@@ -13,14 +13,21 @@ export interface ScheduleColumn {
 export interface ScheduleBand {
   id: string;
   label: string;
-  /** Two-line tab text: curriculum name with its grades below. */
-  title?: string;
-  grades?: string;
+  /** Tab text on phones; the full label is used when missing. */
+  short?: string;
   columns: ScheduleColumn[];
   rows: Record<string, string>[];
   /** Optional per-table column widths (CSS grid-template-columns). */
   gridTemplateColumns?: string;
 }
+
+/** Tuition fees per 120-minute lesson (SGD), shown under the regular timetable. */
+export const tuitionFees: { grades: string; fee: string }[] = [
+  { grades: 'G11–12', fee: 'S$130' },
+  { grades: 'G9–10', fee: 'S$110' },
+  { grades: 'G7–8', fee: 'S$100' },
+  { grades: 'G5–6', fee: 'S$95' },
+];
 
 /** Regroups grade bands into one tab per grade (G12, G11, …), in row order. */
 export function splitByGrade(bands: ScheduleBand[]): ScheduleBand[] {
@@ -39,8 +46,7 @@ export const timetableTimetableEn: ScheduleBand[] = [
   {
     "id": "ib",
     "label": "G11–12 · IB Math",
-    "title": "IB",
-    "grades": "G11–12",
+    "short": "IB",
     "columns": [
       {
         "key": "c1",
@@ -177,8 +183,7 @@ export const timetableTimetableEn: ScheduleBand[] = [
   {
     "id": "igcse",
     "label": "G9–10 · IGCSE Math",
-    "title": "IGCSE",
-    "grades": "G9–10",
+    "short": "IGCSE",
     "columns": [
       {
         "key": "c1",
@@ -298,9 +303,8 @@ export const timetableTimetableEn: ScheduleBand[] = [
   },
   {
     "id": "lower",
-    "label": "Primary – G8 Math",
-    "title": "Primary–G8",
-    "grades": "P3–G8",
+    "label": "G5–G8 Math",
+    "short": "G5–G8",
     "columns": [
       {
         "key": "c1",
@@ -399,14 +403,6 @@ export const timetableTimetableEn: ScheduleBand[] = [
         "dy": "Tue",
         "tm": "17:00–19:00",
         "tut": "Serena"
-      },
-      {
-        "c1": "P3 Local Math",
-        "gr": "P3",
-        "cl": "—",
-        "dy": "Fri",
-        "tm": "14:45–16:45",
-        "tut": "Sunny"
       }
     ]
   }
@@ -416,8 +412,7 @@ export const timetableTimetableKo: ScheduleBand[] = [
   {
     "id": "ib",
     "label": "G11–12 · IB 수학",
-    "title": "IB",
-    "grades": "G11–12",
+    "short": "IB",
     "columns": [
       {
         "key": "c1",
@@ -554,8 +549,7 @@ export const timetableTimetableKo: ScheduleBand[] = [
   {
     "id": "igcse",
     "label": "G9–10 · IGCSE 수학",
-    "title": "IGCSE",
-    "grades": "G9–10",
+    "short": "IGCSE",
     "columns": [
       {
         "key": "c1",
@@ -675,9 +669,8 @@ export const timetableTimetableKo: ScheduleBand[] = [
   },
   {
     "id": "lower",
-    "label": "초등 – G8 수학",
-    "title": "초등–G8",
-    "grades": "P3–G8",
+    "label": "G5–G8 수학",
+    "short": "G5–G8",
     "columns": [
       {
         "key": "c1",
@@ -776,14 +769,6 @@ export const timetableTimetableKo: ScheduleBand[] = [
         "dy": "화",
         "tm": "17:00–19:00",
         "tut": "Serena"
-      },
-      {
-        "c1": "P3 Local Math",
-        "gr": "P3",
-        "cl": "—",
-        "dy": "금",
-        "tm": "14:45–16:45",
-        "tut": "Sunny"
       }
     ]
   }
@@ -793,6 +778,7 @@ export const intensiveTimetableEn: ScheduleBand[] = [
   {
     "id": "ib",
     "label": "G11–12 · IB Math",
+    "short": "IB",
     "columns": [
       {
         "key": "gr",
@@ -871,6 +857,7 @@ export const intensiveTimetableEn: ScheduleBand[] = [
   {
     "id": "igcse",
     "label": "G9–10 · IGCSE Math",
+    "short": "IGCSE",
     "columns": [
       {
         "key": "gr",
@@ -913,7 +900,8 @@ export const intensiveTimetableEn: ScheduleBand[] = [
   },
   {
     "id": "lower",
-    "label": "Primary – G8 Math",
+    "label": "G5–G8 Math",
+    "short": "G5–G8",
     "columns": [
       {
         "key": "gr",
@@ -960,6 +948,7 @@ export const intensiveTimetableKo: ScheduleBand[] = [
   {
     "id": "ib",
     "label": "G11–12 · IB 수학",
+    "short": "IB",
     "columns": [
       {
         "key": "gr",
@@ -1038,6 +1027,7 @@ export const intensiveTimetableKo: ScheduleBand[] = [
   {
     "id": "igcse",
     "label": "G9–10 · IGCSE 수학",
+    "short": "IGCSE",
     "columns": [
       {
         "key": "gr",
@@ -1080,7 +1070,8 @@ export const intensiveTimetableKo: ScheduleBand[] = [
   },
   {
     "id": "lower",
-    "label": "초등 – G8 수학",
+    "label": "G5–G8 수학",
+    "short": "G5–G8",
     "columns": [
       {
         "key": "gr",

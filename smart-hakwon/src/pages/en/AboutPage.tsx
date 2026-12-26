@@ -13,25 +13,24 @@ export default function AboutPage() {
         <div className="wrap">
           <Link className="crumb" to="/">Home /{' '}<b>About</b></Link>
           <span className="eyebrow">About Smart Hakwon</span>
-          <h1>Students deserve to receive an education at the best academy.</h1>
+          <h1>IB and IGCSE Math for International School Students</h1>
         </div>
       </section>
       <section className="section">
         <div className="wrap">
+          <img className="about-photo" src={aboutImg} alt="A Smart Hakwon tutor teaching students in a classroom" width="1999" height="786" />
           <div className="about-intro">
-            <p className="about-lead">First established in 2016, SMARTHAKWON provides IB/IGCSE Mathematics classes for Grade 6–12 students attending international schools in Singapore.</p>
+            <p className="about-lead">Founded in 2016, Smart Hakwon has specialised in IB and IGCSE Math since 2017.</p>
             <div className="about-body">
-              <p>Since 2017, we have been dedicated to offering the best quality education to help students grow into global leaders, specializing in IB/IGCSE math.</p>
-              <p>We strive to provide students and parents with confidence in our methods by delivering the best lectures possible.</p>
+              <p>We teach students from Grade 5 to 12 in classes arranged by grade and level. IB classes are also arranged by school and exam session.</p>
             </div>
           </div>
           <div className="about-facts">
-            <div><b>2016</b><span>First established</span></div>
-            <div><b>2017</b><span>Specialising in IB/IGCSE</span></div>
-            <div><b>Grade 6–12</b><span>International-school students</span></div>
-            <div><b>Orchard Road</b><span>Far East Shopping Centre</span></div>
+            <div><b>Taught by our director</b><span>Imperial College London Mathematics graduate with 15+ years of teaching. Leads key IB and IGCSE classes</span></div>
+            <div><b>30+ regular classes</b><span>From G5 to G12, by grade and subject</span></div>
+            <div><b>IB classes by school</b><span>From G11, paced for schools such as UWC and OFS</span></div>
+            <div><b>Support beyond class</b><span>Study room and Zoom Dok, our online study room</span></div>
           </div>
-          <img className="about-photo" src={aboutImg} alt="A Smart Hakwon tutor teaching students in a classroom" width="1999" height="786" />
         </div>
       </section>
       <section className="section tint">
