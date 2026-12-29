@@ -40,7 +40,7 @@ export function Layout({ locale, page, title, children }: LayoutProps) {
       <SiteHeader locale={locale} page={page} />
       <main>{children}</main>
       <SiteFooter locale={locale} />
-      <FloatingContact locale={locale} compact={page === 'contact'} />
+      <FloatingContact locale={locale} />
     </div>
   );
 }

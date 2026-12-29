@@ -279,14 +279,11 @@ form.f .fgroup:first-child{margin-top:0;border-top:none;padding-top:0}
 .kakao-id .btn{white-space:nowrap}
 .kakao-qr{align-self:center}
 .site-footer{padding-bottom:140px}
-.float-cta{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:40;display:flex;flex-direction:column;align-items:stretch;gap:10px}
-.float-btn{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 18px 0 14px;border-radius:999px;font-weight:700;font-size:15px;box-shadow:0 3px 10px rgba(18,33,59,.18)}
-.float-btn{border:0;cursor:pointer;font-family:var(--sans)}
+.float-cta{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:40;display:flex;flex-direction:column;gap:10px}
+.float-btn{display:flex;align-items:center;justify-content:center;width:46px;height:46px;padding:0;border:0;border-radius:50%;cursor:pointer;box-shadow:0 3px 10px rgba(18,33,59,.18)}
 .float-btn.kakao{background:#FEE500;color:#111}
 .float-btn.whatsapp{background:#1DA851;color:#fff}
 .site-header:has(.menu[open])~.float-cta{display:none}
-.compact .float-btn{width:46px;height:46px;min-height:46px;padding:0;justify-content:center}
-.compact .float-btn span{display:none}
 .site-footer .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;font-size:13px}
 .site-footer .brand{font-family:var(--serif);color:#fff;font-weight:700;font-size:18px;display:block;margin-bottom:8px}
 .site-footer nav{display:flex;gap:24px;flex-wrap:wrap}
@@ -346,8 +343,6 @@ form.f .fgroup:first-child{margin-top:0;border-top:none;padding-top:0}
   .fees dd{margin:0;font-size:22px}
   .tt-actions{padding:12px 14px}
   .float-cta{right:14px;bottom:calc(14px + env(safe-area-inset-bottom))}
-  .float-btn{width:46px;height:46px;min-height:46px;padding:0;justify-content:center}
-  .float-btn span{display:none}
   .map{height:220px}
   .kakao-dialog{inset:auto 0 0 0;margin:0;width:100%;max-width:100%;border:0;border-radius:18px 18px 0 0;animation:sheet-up .2s ease-out}
   .kakao-dialog::backdrop{background:rgba(10,20,40,.45)}
