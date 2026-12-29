@@ -11,7 +11,7 @@ import { timetableTimetableEn } from '../../content/timetables';
  */
 export default function TimetablePage() {
   return (
-    <Layout locale="en" page="timetable" title="Timetable — Smart Hakwon">
+    <Layout locale="en" page="timetable">
       <section className="page-hero tt-hero">
         <Link className="crumb" to="/">Home /{' '}<b>Timetable</b></Link>
         <h1>Regular Timetable</h1>
@@ -23,7 +23,7 @@ export default function TimetablePage() {
           <TuitionFees locale="en" />
           <TimetableActions locale="en" />
           <div className="notes">
-            <div className="note"><b>What do A, B and C mean?</b>Some grades have more than one level, shown as A, B or C. Not sure which one fits? Tell us your child's grade and school and we will suggest a class.</div>
+            <div className="note"><b>What do S, A, B and C mean?</b>We run classes by level so that each student is taught at the right level. Based on the level test result, we place each student in the class that best fits their understanding of math and current level.</div>
             <div className="note"><b>What are "Nov" classes?</b>For students at schools that start in January, such as ACSI, SJII and HCIS. A class opens with 3 or more students, so please ask us if your child's grade is not listed.</div>
             <div className="note"><b>Class size</b>Classes have 3 to 10 students, depending on the course.</div>
             <div className="note"><b>How to register</b>Message us on KakaoTalk (smarthakwon) or WhatsApp (+65 8382 1389). Each class opens once it reaches the minimum number of students.</div>

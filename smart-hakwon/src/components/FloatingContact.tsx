@@ -20,9 +20,10 @@ function WhatsAppIcon() {
 
 /**
  * Inquiry buttons fixed to the bottom-right corner of every page (see `.float-cta`
- * in global.css). WhatsApp opens directly; KakaoTalk opens the "add by ID" window.
+ * in global.css). `compact` shows round icons on wide screens too, as on phones,
+ * so they stay clear of the contact form. WhatsApp opens directly; KakaoTalk opens the "add by ID" window.
  */
-export function FloatingContact({ locale }: { locale: Locale }) {
+export function FloatingContact({ locale, compact }: { locale: Locale; compact?: boolean }) {
   const kakaoName = ui[locale].kakaoButton;
   const kakao = (
     <KakaoButton key="kakao" locale={locale} className="float-btn kakao" cta="kakao-floating" label={kakaoName}>
@@ -36,5 +37,5 @@ export function FloatingContact({ locale }: { locale: Locale }) {
       <span>WhatsApp</span>
     </a>
   );
-  return <div className="float-cta">{locale === 'ko' ? [kakao, whatsapp] : [whatsapp, kakao]}</div>;
+  return <div className={compact ? 'float-cta compact' : 'float-cta'}>{locale === 'ko' ? [kakao, whatsapp] : [whatsapp, kakao]}</div>;
 }

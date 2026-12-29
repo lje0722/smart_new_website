@@ -10,7 +10,7 @@ import { DemoForm } from '../../components/DemoForm';
  */
 export default function ContactPage() {
   return (
-    <Layout locale="ko" page="contact" title="상담 문의 — Smart Hakwon">
+    <Layout locale="ko" page="contact">
       <section className="page-hero">
         <Link className="crumb" to="/ko">홈 /{' '}<b>상담 문의</b></Link>
         <h1>상담 문의</h1>

@@ -11,7 +11,7 @@ import zoomDokImg from '../../assets/zoom-dok.webp';
  */
 export default function HomePage() {
   return (
-    <Layout locale="ko" page="home" title="홈 — Smart Hakwon">
+    <Layout locale="ko" page="home">
       <section className="hero">
         <div className="wrap">
           <div className="hero-copy">
@@ -73,8 +73,8 @@ export default function HomePage() {
   <rect x="3" y="4.5" width="18" height="16" rx="2" />
   <path d="M3 9.5h18M8 2.5v4M16 2.5v4" />
 </svg></div>
-              <h3>학년·수준별 분반</h3>
-              <p>일부 학년은 A, B, C 단계로 나눠 수업합니다. 학년과 학교를 알려주시면 맞는 반을 안내해 드립니다.</p>
+              <h3>수준별 분반</h3>
+              <p>학생의 학습 수준에 맞는 수업을 제공하기 위해 수준별로 반을 운영하고 있습니다.</p>
             </div>
             <div className="card">
               <div className="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B3B6F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 19.5V6a2 2 0 0 1 2-2h13v14.5" /><path d="M6 19.5h13" /><path d="M4 19.5A2 2 0 0 0 6 21.5" /></svg></div>

@@ -28,7 +28,7 @@ npm run typecheck  # TypeScript only
 | Careers | `/careers` | `/ko/careers` | Hiring, Hiring-ko |
 | Contact | `/contact` | `/ko/contact` | Contact, Contact-ko |
 | Privacy Policy | `/privacy` | `/ko/privacy` | Privacy, Privacy-ko |
-| Content library & Wix guide (internal, not in the menu) | `/internal/content-guide` | — | Content |
+| Content library & Wix guide (internal, dev server only) | `/internal/content-guide` | — | Content |
 
 The design had separate **Mobile** artboards. Those are not separate pages here: the same
 route adapts with CSS at **≤1024px (tablet)** and **≤720px (phone)**, matching the mobile
@@ -47,6 +47,7 @@ src/
   assets/                  logo.svg, hero photo, About classroom photo
   content/
     site.ts                menu labels (EN/KO), page URLs, address/phone/social links
+    meta.ts                search title + description of each page (EN/KO)
     timetables.ts          Timetable + Intensive Class tables (edit classes here)
   components/
     Layout.tsx             page shell: header + <main> + footer, sets <html lang> and title

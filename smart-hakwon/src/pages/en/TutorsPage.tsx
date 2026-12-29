@@ -13,7 +13,7 @@ import nidhiPhoto from '../../assets/tutors/nidhi.avif';
  */
 export default function TutorsPage() {
   return (
-    <Layout locale="en" page="tutors" title="Tutors — Smart Hakwon">
+    <Layout locale="en" page="tutors">
       <section className="page-hero">
         <Link className="crumb" to="/">Home /{' '}<b>Tutors</b></Link>
         <h1>Meet our tutors</h1>

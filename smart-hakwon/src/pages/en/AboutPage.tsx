@@ -9,7 +9,7 @@ import aboutImg from '../../assets/about-classroom.webp';
  */
 export default function AboutPage() {
   return (
-    <Layout locale="en" page="about" title="About — Smart Hakwon">
+    <Layout locale="en" page="about">
       <section className="about-hero">
         <div className="wrap">
           <Link className="crumb" to="/">Home /{' '}<b>About</b></Link>

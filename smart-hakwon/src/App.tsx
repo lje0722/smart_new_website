@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react';
 import { Navigate, Route, Routes } from 'react-router-dom';
 import { ScrollToTop } from './components/ScrollToTop';
 
@@ -19,8 +20,9 @@ import CareersKo from './pages/ko/CareersPage';
 import ContactKo from './pages/ko/ContactPage';
 import PrivacyKo from './pages/ko/PrivacyPage';
 
-import ContentGuidePage from './pages/internal/ContentGuidePage';
-import TimetableCmsPage from './pages/demo/TimetableCmsPage';
+/** Internal pages: only on the local dev server, left out of the public build. */
+const ContentGuidePage = import.meta.env.DEV ? lazy(() => import('./pages/internal/ContentGuidePage')) : null;
+const TimetableCmsPage = import.meta.env.DEV ? lazy(() => import('./pages/demo/TimetableCmsPage')) : null;
 
 /**
  * Routes. English lives at the root, Korean under /ko.
@@ -50,8 +52,8 @@ export default function App() {
         <Route path="/ko/contact" element={<ContactKo />} />
         <Route path="/ko/privacy" element={<PrivacyKo />} />
 
-        <Route path="/internal/content-guide" element={<ContentGuidePage />} />
-        <Route path="/demo/timetable-cms" element={<TimetableCmsPage />} />
+        {ContentGuidePage && <Route path="/internal/content-guide" element={<Suspense><ContentGuidePage /></Suspense>} />}
+        {TimetableCmsPage && <Route path="/demo/timetable-cms" element={<Suspense><TimetableCmsPage /></Suspense>} />}
 
         {/* Old Wix URLs and unknown paths */}
         <Route path="/summer-program" element={<Navigate to="/intensive" replace />} />

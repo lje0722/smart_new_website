@@ -8,7 +8,7 @@ import { DemoForm } from '../../components/DemoForm';
  */
 export default function CareersPage() {
   return (
-    <Layout locale="en" page="careers" title="Careers — Smart Hakwon">
+    <Layout locale="en" page="careers">
       <section className="page-hero">
         <Link className="crumb" to="/">Home /{' '}<b>Careers</b></Link>
         <h1>Teach Math with Smart Hakwon</h1>
@@ -201,9 +201,7 @@ export default function CareersPage() {
             </div>
             <label className="agree">
               <input type="checkbox" required />
-              {' '}I agree to the{' '}
-              <Link to="/privacy">Privacy Policy</Link>
-              {' '}(PDPA) for the use of my data in this application. *
+              <span>I agree to the{' '}<Link to="/privacy">Privacy Policy</Link>{' '}(PDPA) for the use of my data in this application. *</span>
             </label>
             <button className="btn btn-primary" type="submit">Submit Application</button>
           </DemoForm>

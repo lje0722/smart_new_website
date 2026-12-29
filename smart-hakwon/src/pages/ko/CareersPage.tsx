@@ -8,7 +8,7 @@ import { DemoForm } from '../../components/DemoForm';
  */
 export default function CareersPage() {
   return (
-    <Layout locale="ko" page="careers" title="채용 — Smart Hakwon">
+    <Layout locale="ko" page="careers">
       <section className="page-hero">
         <Link className="crumb" to="/ko">홈 /{' '}<b>채용</b></Link>
         <h1>스마트학원 수학 강사 채용</h1>
@@ -201,9 +201,7 @@ export default function CareersPage() {
             </div>
             <label className="agree">
               <input type="checkbox" required />
-              {' '}지원 정보 처리를 위한{' '}
-              <Link to="/ko/privacy">개인정보처리방침</Link>
-              {' '}(PDPA)에 동의합니다. *
+              <span>지원 정보 처리를 위한{' '}<Link to="/ko/privacy">개인정보처리방침</Link>{' '}(PDPA)에 동의합니다. *</span>
             </label>
             <button className="btn btn-primary" type="submit">지원서 제출</button>
           </DemoForm>

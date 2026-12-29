@@ -10,7 +10,7 @@ import { intensiveTimetableEn } from '../../content/timetables';
  */
 export default function IntensivePage() {
   return (
-    <Layout locale="en" page="intensive" title="Intensive Class — Smart Hakwon">
+    <Layout locale="en" page="intensive">
       <section className="page-hero">
         <Link className="crumb" to="/">Home /{' '}<b>Intensive Class</b></Link>
         <h1>Intensive Class</h1>

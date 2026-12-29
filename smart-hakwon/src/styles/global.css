@@ -166,7 +166,7 @@ h1,h2,h3{margin:0;color:var(--navy)}
 .tutor .name{font-weight:700;font-size:17px;color:var(--navy)}
 .tutor .role{font-size:13px;font-weight:700;color:var(--accent)}
 .tutor .short{font-size:13.5px;color:var(--muted)}
-.tutor ul{margin:4px 0 0;padding-left:18px;font-size:13.5px;line-height:1.6;color:var(--body);display:flex;flex-direction:column;gap:6px}
+.tutor ul{margin:4px 0 0;padding-left:18px;font-size:15px;line-height:1.6;color:var(--body);display:flex;flex-direction:column;gap:6px}
 
 /* testimonial */
 .story{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
@@ -285,6 +285,8 @@ form.f .fgroup:first-child{margin-top:0;border-top:none;padding-top:0}
 .float-btn.kakao{background:#FEE500;color:#111}
 .float-btn.whatsapp{background:#1DA851;color:#fff}
 .site-header:has(.menu[open])~.float-cta{display:none}
+.compact .float-btn{width:46px;height:46px;min-height:46px;padding:0;justify-content:center}
+.compact .float-btn span{display:none}
 .site-footer .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;font-size:13px}
 .site-footer .brand{font-family:var(--serif);color:#fff;font-weight:700;font-size:18px;display:block;margin-bottom:8px}
 .site-footer nav{display:flex;gap:24px;flex-wrap:wrap}

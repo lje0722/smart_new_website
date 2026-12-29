@@ -7,7 +7,7 @@ import { Layout } from '../../components/Layout';
  */
 export default function PrivacyPage() {
   return (
-    <Layout locale="en" page="privacy" title="Privacy Policy — Smart Hakwon">
+    <Layout locale="en" page="privacy">
       <section className="page-hero">
         <Link className="crumb" to="/">Home /{' '}<b>Privacy Policy</b></Link>
         <h1>Privacy Policy</h1>
