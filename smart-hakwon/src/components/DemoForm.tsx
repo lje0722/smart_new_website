@@ -1,5 +1,5 @@
 import { useState, type CSSProperties, type FormEvent, type ReactNode } from 'react';
-import { submitForm, type FormName } from '../lib/forms';
+import { isIncomplete, submitForm, type FormName } from '../lib/forms';
 import { ui, type Locale } from '../content/site';
 
 interface DemoFormProps {
@@ -10,26 +10,36 @@ interface DemoFormProps {
   children: ReactNode;
 }
 
-/**
- * Wraps the enquiry / job-application forms. The design had no backend, so
- * submission goes through `submitForm` in src/lib/forms.ts — replace that one
- * function to connect Wix Forms, a Wix CMS collection, or an email service.
- */
+type Status = 'idle' | 'incomplete' | 'sending' | 'sent' | 'failed';
+
+/** Wraps the enquiry and job-application forms and sends them to Wix Forms (src/lib/forms.ts). */
 export function DemoForm({ name, locale, className, style, children }: DemoFormProps) {
-  const [sent, setSent] = useState(false);
+  const [status, setStatus] = useState<Status>('idle');
 
   const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    await submitForm(name, new FormData(e.currentTarget));
-    setSent(true);
+    if (status === 'sending') return;
+    const form = e.currentTarget;
+    const data = new FormData(form);
+    if (isIncomplete(name, data)) return setStatus('incomplete');
+    setStatus('sending');
+    try {
+      await submitForm(name, data);
+      form.reset();
+      setStatus('sent');
+    } catch (error) {
+      console.error(error);
+      setStatus('failed');
+    }
   };
 
+  const messages = ui[locale].form;
   return (
     <form className={className} style={style} onSubmit={onSubmit}>
       {children}
-      {sent && (
+      {status !== 'idle' && (
         <p className="form-status" role="status">
-          {ui[locale].formNotice}
+          {status === 'incomplete' ? messages.incomplete[name] : messages[status]}
         </p>
       )}
     </form>

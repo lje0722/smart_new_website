@@ -48,7 +48,7 @@ src/
   content/
     site.ts                menu labels (EN/KO), page URLs, address/phone/social links
     meta.ts                search title + description of each page (EN/KO)
-    timetables.ts          Timetable + Intensive Class tables (edit classes here)
+    timetables.ts          tuition fees + turns Wix CMS rows into tables
   components/
     Layout.tsx             page shell: header + <main> + footer, sets <html lang> and title
     SiteHeader.tsx         logo, main menu, language switch, CTA, mobile menu
@@ -57,7 +57,7 @@ src/
     ScheduleTable.tsx      one timetable table
     DemoForm.tsx           wrapper for the enquiry and application forms
     Icons.tsx, ScrollToTop.tsx
-  lib/forms.ts             submitForm(): the single place to connect a real form backend
+  lib/forms.ts             submitForm(): sends both forms to Wix Forms
   pages/en/*.tsx           one file per English page
   pages/ko/*.tsx           one file per Korean page
   pages/internal/          the content-library artboard
@@ -67,7 +67,8 @@ public/favicon.svg         the book mark from the logo
 ### Common edits
 
 - **Menu names, phone number, address, social links:** `src/content/site.ts`
-- **Timetable rows (both pages, both languages):** `src/content/timetables.ts`
+- **Timetable rows, tutors, term dates:** the Wix dashboard, under CMS (collections `Timetable`, `IntensiveTimetable`, `Tutors`, `PageText`)
+- **Tuition fees:** `src/content/timetables.ts`
 - **Colours, fonts, content width (`--max: 1200px`), side padding:** `:root` in `src/styles/global.css`
 - **Page text:** the matching file in `src/pages/en` or `src/pages/ko`
 - **Images:** replace a file in `src/assets/` and keep the same name, or import a new file in the page
@@ -79,15 +80,13 @@ public/favicon.svg         the book mark from the logo
 - The **mobile hamburger menu** (a `<details>` element that closes after you navigate)
 - **Grade tabs** on the Timetable and Intensive Class pages
 - **"Read the full story"** on the home-page testimonial, which expands and collapses
-- **Forms** (Contact enquiry and Careers application): they validate and submit through
-  `src/lib/forms.ts` (see "Not transferred exactly" below)
+- **Forms** (Contact enquiry and Careers application): they are sent to Wix Forms by
+  `src/lib/forms.ts` and appear in the Wix dashboard under "Forms & Submissions"
 
 ## Not transferred exactly
 
-1. **Forms are not connected to a backend.** The design had none. Submitting shows a
-   "preview" notice and logs the values to the console. To go live, connect
-   `submitForm()` in `src/lib/forms.ts` to Wix Forms or Wix CMS (via the Wix SDK or REST API),
-   or to an email service.
+1. **Forms** had no backend in the design. They now go to Wix Forms; the form IDs and the field
+   naming rule are at the top of `src/lib/forms.ts`.
 2. **The logo is a recreation.** The book symbol is redrawn as vector shapes in navy tones.
    The "SMART HAKWON / ACADEMIC CENTRE" lettering is traced from a photo of the sign, so its
    edges may look slightly uneven at very large sizes. Replace `src/assets/logo.svg` with the
@@ -123,8 +122,8 @@ project does not assume it can. It is organised so that a later move is mostly a
   `.card`s, `.table`, and `.notes`. Each block corresponds to one Wix section or strip with
   a repeater.
 - **Assets are local files** in `src/assets/`, ready to upload to the Wix Media Manager.
-- **The form backend is one function** (`submitForm`), so it can be pointed at Wix Forms or
-  Wix Data later without touching the pages.
+- **The form backend is one function** (`submitForm`), which sends to Wix Forms, so it
+  can be changed without touching the pages.
 - **Interactive parts are small and isolated.** `GradeTabs` and the mobile menu can be rebuilt
   with Wix's native tabs and menu elements, or kept as a custom element / Velo code.
 

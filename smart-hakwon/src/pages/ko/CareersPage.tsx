@@ -77,7 +77,7 @@ export default function CareersPage() {
             <h2 className="serif" style={{ color: "#fff", fontSize: "28px" }}>지원서 작성</h2>
             <ol className="list" style={{ color: "#D3DDF0", fontSize: "15px" }}>
               <li>자유로운 수학 주제로 20분 시범 강의를 녹화해 Google Drive에 올려주세요.</li>
-              <li>이력서와 영상 링크를 이 양식으로 제출해 주세요.</li>
+              <li>이력서도 같은 폴더에 넣고, 폴더 링크를 이 양식으로 제출해 주세요.</li>
             </ol>
             <p style={{ margin: 0, color: "#9FB3D6", fontSize: "13.5px" }}>채용 관련 문의:{' '}<b style={{ color: "#fff" }}>enquiry@smarthakwon.com</b></p>
           </div>
@@ -123,81 +123,33 @@ export default function CareersPage() {
               <legend>강의 가능 레벨 *</legend>
               <div className="checks">
                 <label>
-                  <input type="checkbox" />
+                  <input type="checkbox" name="a-levels" value="G5–G8" />
                   {' '}G5–G8
                 </label>
                 <label>
-                  <input type="checkbox" />
+                  <input type="checkbox" name="a-levels" value="IGCSE (Add / Extended)" />
                   {' '}IGCSE (Add / Extended)
                 </label>
                 <label>
-                  <input type="checkbox" />
+                  <input type="checkbox" name="a-levels" value="IB AA SL" />
                   {' '}IB AA SL
                 </label>
                 <label>
-                  <input type="checkbox" />
+                  <input type="checkbox" name="a-levels" value="IB AA HL" />
                   {' '}IB AA HL
                 </label>
               </div>
             </fieldset>
             <p className="fgroup">근무 가능 조건</p>
-            <div className="fr">
-              <div className="fld">
-                <label htmlFor="a-type">희망 고용 형태 *</label>
-                <select id="a-type" required name="a-type">
-                  <option value="">선택</option>
-                  <option>파트타임</option>
-                  <option>풀타임</option>
-                  <option>무관</option>
-                </select>
-              </div>
-              <div className="fld">
-                <label htmlFor="a-start">근무 시작 가능일 *</label>
-                <input id="a-start" placeholder="예: 2027년 1월" required name="a-start" />
-              </div>
+            <div className="fld">
+              <label htmlFor="a-start">근무 시작 가능일 *</label>
+              <input id="a-start" placeholder="예: 2027년 1월" required name="a-start" />
             </div>
-            <fieldset className="fld">
-              <legend>수업 가능 시간 *</legend>
-              <div className="checks">
-                <label>
-                  <input type="checkbox" />
-                  {' '}평일 저녁 (17:00–21:15)
-                </label>
-                <label>
-                  <input type="checkbox" />
-                  {' '}토요일
-                </label>
-                <label>
-                  <input type="checkbox" />
-                  {' '}일요일
-                </label>
-              </div>
-            </fieldset>
             <p className="fgroup">제출 서류</p>
             <div className="fld">
-              <label htmlFor="a-video">시범 강의 영상 (Google Drive 링크) *</label>
-              <input id="a-video" type="url" placeholder="https://drive.google.com/…" required name="a-video" />
-            </div>
-            <div className="fr">
-              <div className="fld">
-                <label htmlFor="a-cv">이력서 (PDF) *</label>
-                <input id="a-cv" type="file" accept=".pdf,.doc,.docx" required name="a-cv" />
-              </div>
-              <div className="fld">
-                <label htmlFor="a-cover">자기소개서 (선택)</label>
-                <input id="a-cover" type="file" accept=".pdf,.doc,.docx" name="a-cover" />
-              </div>
-            </div>
-            <div className="fld">
-              <label htmlFor="a-heard">저희를 어떻게 알게 되셨나요?</label>
-              <select id="a-heard" name="a-heard">
-                <option value="">선택</option>
-                <option>학원 웹사이트</option>
-                <option>LinkedIn</option>
-                <option>구인 사이트</option>
-                <option>지인 추천</option>
-                <option>기타</option>
-              </select>
+              <label htmlFor="a-link">이력서와 시범 강의 영상 (Google Drive 링크) *</label>
+              <input id="a-link" type="url" placeholder="https://drive.google.com/…" aria-describedby="a-link-hint" required name="a-link" />
+              <p id="a-link-hint" style={{ margin: 0, fontSize: "13.5px", color: "var(--muted)" }}>이력서와 영상을 한 폴더에 넣고, 링크가 있는 사람은 누구나 볼 수 있게 설정해 주세요.</p>
             </div>
             <label className="agree">
               <input type="checkbox" required />

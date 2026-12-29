@@ -22,7 +22,6 @@ import PrivacyKo from './pages/ko/PrivacyPage';
 
 /** Internal pages: only on the local dev server, left out of the public build. */
 const ContentGuidePage = import.meta.env.DEV ? lazy(() => import('./pages/internal/ContentGuidePage')) : null;
-const TimetableCmsPage = import.meta.env.DEV ? lazy(() => import('./pages/demo/TimetableCmsPage')) : null;
 
 /**
  * Routes. English lives at the root, Korean under /ko.
@@ -53,7 +52,6 @@ export default function App() {
         <Route path="/ko/privacy" element={<PrivacyKo />} />
 
         {ContentGuidePage && <Route path="/internal/content-guide" element={<Suspense><ContentGuidePage /></Suspense>} />}
-        {TimetableCmsPage && <Route path="/demo/timetable-cms" element={<Suspense><TimetableCmsPage /></Suspense>} />}
 
         {/* Old Wix URLs and unknown paths */}
         <Route path="/summer-program" element={<Navigate to="/intensive" replace />} />

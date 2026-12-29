@@ -2,13 +2,17 @@ import { Link } from 'react-router-dom';
 import { Layout } from '../../components/Layout';
 import { ContactCta } from '../../components/ContactCta';
 import { GradeTabs } from '../../components/GradeTabs';
-import { intensiveTimetableEn } from '../../content/timetables';
+import { CmsStatus } from '../../components/CmsStatus';
+import { toBands } from '../../content/timetables';
+import { useCollection, usePageText } from '../../lib/wixCms';
 
 /**
  * Intensive Class — Smart Hakwon
  * Converted from the Claude Design artboard "Summer.dc.html".
  */
 export default function IntensivePage() {
+  const rows = useCollection('IntensiveTimetable');
+  const title = usePageText('intensive-title', 'en');
   return (
     <Layout locale="en" page="intensive">
       <section className="page-hero">
@@ -20,9 +24,13 @@ export default function IntensivePage() {
         <div className="wrap">
           <div className="head">
             <span className="eyebrow">Schedule</span>
-            <h2>2026 Winter Intensive Class timetable</h2>
+            <h2>{title || '\u00a0'}</h2>
           </div>
-          <GradeTabs ariaLabel="Grade band" bands={intensiveTimetableEn} />
+          {rows && rows !== 'error' ? (
+            <GradeTabs ariaLabel="Grade band" bands={toBands(rows, 'en', 'intensive')} />
+          ) : (
+            <CmsStatus locale="en" error={rows === 'error'} />
+          )}
           <div className="notes">
             <div className="note"><b>Registration</b>KakaoTalk (smarthakwon) or call 8382-1389. Current regular-course students get priority, and some classes may fill before the program starts.</div>
           </div>

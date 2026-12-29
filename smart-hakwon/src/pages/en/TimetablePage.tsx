@@ -3,23 +3,31 @@ import { Layout } from '../../components/Layout';
 import { CurriculumTimetable } from '../../components/CurriculumTimetable';
 import { TimetableActions } from '../../components/TimetableActions';
 import { TuitionFees } from '../../components/TuitionFees';
-import { timetableTimetableEn } from '../../content/timetables';
+import { CmsStatus } from '../../components/CmsStatus';
+import { toBands } from '../../content/timetables';
+import { useCollection, usePageText } from '../../lib/wixCms';
 
 /**
  * Timetable — Smart Hakwon
  * Converted from the Claude Design artboard "Timetable.dc.html".
  */
 export default function TimetablePage() {
+  const rows = useCollection('Timetable');
+  const period = usePageText('timetable-period', 'en');
   return (
     <Layout locale="en" page="timetable">
       <section className="page-hero tt-hero">
         <Link className="crumb" to="/">Home /{' '}<b>Timetable</b></Link>
         <h1>Regular Timetable</h1>
-        <p className="sub">Aug 2026–Jun 2027 · Once a week, 120 minutes per class</p>
+        <p className="sub">{(period ? `${period} · ` : '') + 'Once a week, 120 minutes per class'}</p>
       </section>
       <section className="section tint" id="timetable">
         <div className="wrap">
-          <CurriculumTimetable locale="en" bands={timetableTimetableEn} />
+          {rows && rows !== 'error' ? (
+            <CurriculumTimetable locale="en" bands={toBands(rows, 'en', 'regular')} />
+          ) : (
+            <CmsStatus locale="en" error={rows === 'error'} />
+          )}
           <TuitionFees locale="en" />
           <TimetableActions locale="en" />
           <div className="notes">

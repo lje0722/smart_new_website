@@ -77,7 +77,7 @@ export default function CareersPage() {
             <h2 className="serif" style={{ color: "#fff", fontSize: "28px" }}>Application form</h2>
             <ol className="list" style={{ color: "#D3DDF0", fontSize: "15px" }}>
               <li>Record a 20-minute sample lesson on a Math topic of your choice and upload it to Google Drive.</li>
-              <li>Submit this form with your CV and the video link.</li>
+              <li>Add your CV to the same folder and submit the folder link with this form.</li>
             </ol>
             <p style={{ margin: 0, color: "#9FB3D6", fontSize: "13.5px" }}>Questions about the role? Email{' '}<b style={{ color: "#fff" }}>enquiry@smarthakwon.com</b></p>
           </div>
@@ -102,9 +102,9 @@ export default function CareersPage() {
                 <label htmlFor="a-res">Residency status *</label>
                 <select id="a-res" required name="a-res">
                   <option value="">Select</option>
-                  <option>Singapore Citizen</option>
-                  <option>Permanent Resident</option>
-                  <option>Other</option>
+                  <option value="싱가포르 시민권자">Singapore Citizen</option>
+                  <option value="영주권자">Permanent Resident</option>
+                  <option value="기타">Other</option>
                 </select>
               </div>
             </div>
@@ -123,81 +123,33 @@ export default function CareersPage() {
               <legend>Levels you can teach *</legend>
               <div className="checks">
                 <label>
-                  <input type="checkbox" />
+                  <input type="checkbox" name="a-levels" value="G5–G8" />
                   {' '}G5–G8
                 </label>
                 <label>
-                  <input type="checkbox" />
+                  <input type="checkbox" name="a-levels" value="IGCSE (Add / Extended)" />
                   {' '}IGCSE (Add / Extended)
                 </label>
                 <label>
-                  <input type="checkbox" />
+                  <input type="checkbox" name="a-levels" value="IB AA SL" />
                   {' '}IB AA SL
                 </label>
                 <label>
-                  <input type="checkbox" />
+                  <input type="checkbox" name="a-levels" value="IB AA HL" />
                   {' '}IB AA HL
                 </label>
               </div>
             </fieldset>
             <p className="fgroup">Availability</p>
-            <div className="fr">
-              <div className="fld">
-                <label htmlFor="a-type">Preferred type *</label>
-                <select id="a-type" required name="a-type">
-                  <option value="">Select</option>
-                  <option>Part-time</option>
-                  <option>Full-time</option>
-                  <option>Either</option>
-                </select>
-              </div>
-              <div className="fld">
-                <label htmlFor="a-start">Earliest start date *</label>
-                <input id="a-start" placeholder="e.g. January 2027" required name="a-start" />
-              </div>
+            <div className="fld">
+              <label htmlFor="a-start">Earliest start date *</label>
+              <input id="a-start" placeholder="e.g. January 2027" required name="a-start" />
             </div>
-            <fieldset className="fld">
-              <legend>When can you teach? *</legend>
-              <div className="checks">
-                <label>
-                  <input type="checkbox" />
-                  {' '}Weekday evenings (17:00–21:15)
-                </label>
-                <label>
-                  <input type="checkbox" />
-                  {' '}Saturday
-                </label>
-                <label>
-                  <input type="checkbox" />
-                  {' '}Sunday
-                </label>
-              </div>
-            </fieldset>
             <p className="fgroup">Documents</p>
             <div className="fld">
-              <label htmlFor="a-video">Sample lesson video (Google Drive link) *</label>
-              <input id="a-video" type="url" placeholder="https://drive.google.com/…" required name="a-video" />
-            </div>
-            <div className="fr">
-              <div className="fld">
-                <label htmlFor="a-cv">CV (PDF) *</label>
-                <input id="a-cv" type="file" accept=".pdf,.doc,.docx" required name="a-cv" />
-              </div>
-              <div className="fld">
-                <label htmlFor="a-cover">Cover letter (optional)</label>
-                <input id="a-cover" type="file" accept=".pdf,.doc,.docx" name="a-cover" />
-              </div>
-            </div>
-            <div className="fld">
-              <label htmlFor="a-heard">How did you hear about us?</label>
-              <select id="a-heard" name="a-heard">
-                <option value="">Select</option>
-                <option>Our website</option>
-                <option>LinkedIn</option>
-                <option>Job portal</option>
-                <option>Referral</option>
-                <option>Other</option>
-              </select>
+              <label htmlFor="a-link">CV and sample lesson video (Google Drive link) *</label>
+              <input id="a-link" type="url" placeholder="https://drive.google.com/…" aria-describedby="a-link-hint" required name="a-link" />
+              <p id="a-link-hint" style={{ margin: 0, fontSize: "13.5px", color: "var(--muted)" }}>Put both in one folder and allow anyone with the link to view it.</p>
             </div>
             <label className="agree">
               <input type="checkbox" required />

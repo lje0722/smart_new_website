@@ -58,9 +58,9 @@ export default function ContactPage() {
               <div className="fld">
                 <label htmlFor="c-rel">Relationship to student</label>
                 <select id="c-rel" name="c-rel">
-                  <option>Parent</option>
-                  <option>Student</option>
-                  <option>Other</option>
+                  <option value="학부모">Parent</option>
+                  <option value="학생">Student</option>
+                  <option value="기타">Other</option>
                 </select>
               </div>
               <div className="fld">

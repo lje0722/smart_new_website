@@ -86,7 +86,12 @@ export const ui: Record<
     switchAria: string;
     homeAria: string;
     kakao: string;
-    formNotice: string;
+    form: {
+      sending: string;
+      sent: string;
+      failed: string;
+      incomplete: { contact: string; careers: string };
+    };
     askTimetable: string;
     curriculum: string;
     kakaoButton: string;
@@ -102,8 +107,15 @@ export const ui: Record<
     switchAria: '한국어로 보기',
     homeAria: 'Smart Hakwon home',
     kakao: 'KakaoTalk: smarthakwon',
-    formNotice:
-      'Thank you! (Preview build: this form is not connected yet — please message us on KakaoTalk or WhatsApp.)',
+    form: {
+      sending: 'Sending…',
+      sent: 'Thank you. We have received your submission and will get back to you.',
+      failed: 'Sorry, this could not be sent. Please check your details and try again, or message us on KakaoTalk or WhatsApp.',
+      incomplete: {
+        contact: 'Please enter an email address or a contact number so we can reply.',
+        careers: 'Please choose at least one level you can teach.',
+      },
+    },
     curriculum: 'Curriculum',
     askTimetable: 'Not sure which class fits? Ask us.',
     kakaoButton: 'KakaoTalk',
@@ -118,8 +130,15 @@ export const ui: Record<
     switchAria: 'View in English',
     homeAria: 'Smart Hakwon home',
     kakao: '카카오톡: smarthakwon',
-    formNotice:
-      '감사합니다! (미리보기 버전: 아직 폼이 연결되지 않았습니다 — 카카오톡 또는 WhatsApp으로 문의해 주세요.)',
+    form: {
+      sending: '보내는 중입니다…',
+      sent: '감사합니다. 잘 접수되었습니다. 확인 후 연락드리겠습니다.',
+      failed: '보내지 못했습니다. 입력하신 내용을 확인하신 뒤 다시 시도하시거나, 카카오톡 또는 WhatsApp으로 문의해 주세요.',
+      incomplete: {
+        contact: '답변을 드릴 수 있도록 이메일이나 연락처 중 하나를 입력해 주세요.',
+        careers: '강의 가능 레벨을 하나 이상 선택해 주세요.',
+      },
+    },
     curriculum: '커리큘럼',
     askTimetable: '우리 아이에게 맞는 반이 궁금하신가요?',
     kakaoButton: '카카오톡',
