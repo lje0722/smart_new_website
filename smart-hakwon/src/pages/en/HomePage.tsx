@@ -99,8 +99,8 @@ export default function HomePage() {
             <div className="card study-card">
               <img src={studyRoomImg} alt="The Smart Hakwon study room, with rows of desks facing a window" width="1672" height="941" loading="lazy" />
               <div className="body">
-                <h3>Study room</h3>
-                <p>Our students can come in to study before or after class, or on days without a lesson.</p>
+                <h3>Study Room for Enrolled Students</h3>
+                <p>We provide a study space exclusively for enrolled students, who are free to come in and study even on days without a lesson.</p>
               </div>
             </div>
             <div className="card study-card">

@@ -99,8 +99,8 @@ export default function HomePage() {
             <div className="card study-card">
               <img src={studyRoomImg} alt="창가를 향해 책상이 놓인 스마트학원 자습실" width="1672" height="941" loading="lazy" />
               <div className="body">
-                <h3>자습실</h3>
-                <p>수업 전후는 물론 수업이 없는 날에도 재원생이 와서 공부할 수 있습니다.</p>
+                <h3>재원생 전용 자습실</h3>
+                <p>수업이 없는 날에도 자유롭게 방문하여 공부할 수 있도록 재원생 전용 학습 공간을 제공합니다.</p>
               </div>
             </div>
             <div className="card study-card">
