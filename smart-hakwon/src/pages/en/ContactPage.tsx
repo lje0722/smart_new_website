@@ -75,7 +75,7 @@ export default function ContactPage() {
               </div>
               <div className="fld">
                 <label htmlFor="c-source">How did you hear about us?</label>
-                <select id="c-source" name="c-source">
+                <select id="c-source" name="c-source" required>
                   <option value="">Please select</option>
                   <option value="지인 소개">Friend or family</option>
                   <option value="구글 검색">Google Search</option>
