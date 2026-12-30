@@ -74,7 +74,7 @@ export default function ContactPage() {
                 <input id="c-subject" placeholder="예: IB Math AA HL" name="c-subject" />
               </div>
               <div className="fld">
-                <label htmlFor="c-source">어떻게 알게 되셨나요?</label>
+                <label htmlFor="c-source">어떻게 알게 되셨나요? *</label>
                 <select id="c-source" name="c-source" required>
                   <option value="">선택해 주세요</option>
                   <option>지인 소개</option>
