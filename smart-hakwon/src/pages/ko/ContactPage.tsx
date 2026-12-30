@@ -37,24 +37,18 @@ export default function ContactPage() {
             <div className="fr">
               <div className="fld">
                 <label htmlFor="c-first">이름</label>
-                <input id="c-first" autoComplete="given-name" name="c-first" />
+                <input id="c-first" autoComplete="name" name="c-first" />
               </div>
-              <div className="fld">
-                <label htmlFor="c-last">성</label>
-                <input id="c-last" autoComplete="family-name" name="c-last" />
-              </div>
-            </div>
-            <div className="fr">
               <div className="fld">
                 <label htmlFor="c-email">이메일</label>
                 <input id="c-email" type="email" autoComplete="email" name="c-email" />
               </div>
+            </div>
+            <div className="fr">
               <div className="fld">
                 <label htmlFor="c-phone">연락처</label>
                 <input id="c-phone" type="tel" autoComplete="tel" name="c-phone" />
               </div>
-            </div>
-            <div className="fr">
               <div className="fld">
                 <label htmlFor="c-rel">학생과의 관계</label>
                 <select id="c-rel" name="c-rel">
@@ -63,19 +57,34 @@ export default function ContactPage() {
                   <option>기타</option>
                 </select>
               </div>
+            </div>
+            <div className="fr">
               <div className="fld">
                 <label htmlFor="c-grade">학년</label>
                 <input id="c-grade" placeholder="예: G10" name="c-grade" />
               </div>
-            </div>
-            <div className="fr">
               <div className="fld">
                 <label htmlFor="c-school">학교</label>
                 <input id="c-school" placeholder="예: UWC Dover" name="c-school" />
               </div>
+            </div>
+            <div className="fr">
               <div className="fld">
                 <label htmlFor="c-subject">과목</label>
                 <input id="c-subject" placeholder="예: IB Math AA HL" name="c-subject" />
+              </div>
+              <div className="fld">
+                <label htmlFor="c-source">어떻게 알게 되셨나요?</label>
+                <select id="c-source" name="c-source">
+                  <option value="">선택해 주세요</option>
+                  <option>지인 소개</option>
+                  <option>구글 검색</option>
+                  <option>구글 지도</option>
+                  <option>네이버 블로그</option>
+                  <option>인스타그램</option>
+                  <option>간판</option>
+                  <option>기타</option>
+                </select>
               </div>
             </div>
             <div className="fld">

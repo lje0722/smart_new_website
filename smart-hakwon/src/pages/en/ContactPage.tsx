@@ -36,25 +36,19 @@ export default function ContactPage() {
           <DemoForm name="contact" locale="en" className="f">
             <div className="fr">
               <div className="fld">
-                <label htmlFor="c-first">First name</label>
-                <input id="c-first" autoComplete="given-name" name="c-first" />
+                <label htmlFor="c-first">Name</label>
+                <input id="c-first" autoComplete="name" name="c-first" />
               </div>
-              <div className="fld">
-                <label htmlFor="c-last">Last name</label>
-                <input id="c-last" autoComplete="family-name" name="c-last" />
-              </div>
-            </div>
-            <div className="fr">
               <div className="fld">
                 <label htmlFor="c-email">Email</label>
                 <input id="c-email" type="email" autoComplete="email" name="c-email" />
               </div>
+            </div>
+            <div className="fr">
               <div className="fld">
                 <label htmlFor="c-phone">Contact number</label>
                 <input id="c-phone" type="tel" autoComplete="tel" name="c-phone" />
               </div>
-            </div>
-            <div className="fr">
               <div className="fld">
                 <label htmlFor="c-rel">Relationship to student</label>
                 <select id="c-rel" name="c-rel">
@@ -63,19 +57,34 @@ export default function ContactPage() {
                   <option value="기타">Other</option>
                 </select>
               </div>
+            </div>
+            <div className="fr">
               <div className="fld">
                 <label htmlFor="c-grade">Grade</label>
                 <input id="c-grade" placeholder="e.g. G10" name="c-grade" />
               </div>
-            </div>
-            <div className="fr">
               <div className="fld">
                 <label htmlFor="c-school">School</label>
                 <input id="c-school" placeholder="e.g. UWC Dover" name="c-school" />
               </div>
+            </div>
+            <div className="fr">
               <div className="fld">
                 <label htmlFor="c-subject">Subject</label>
                 <input id="c-subject" placeholder="e.g. IB Math AA HL" name="c-subject" />
+              </div>
+              <div className="fld">
+                <label htmlFor="c-source">How did you hear about us?</label>
+                <select id="c-source" name="c-source">
+                  <option value="">Please select</option>
+                  <option value="지인 소개">Friend or family</option>
+                  <option value="구글 검색">Google Search</option>
+                  <option value="구글 지도">Google Maps</option>
+                  <option value="네이버 블로그">Naver Blog</option>
+                  <option value="인스타그램">Instagram</option>
+                  <option value="간판">Street sign</option>
+                  <option value="기타">Other</option>
+                </select>
               </div>
             </div>
             <div className="fld">
